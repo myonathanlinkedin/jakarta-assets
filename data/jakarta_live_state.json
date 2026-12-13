@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-13T20:52:36Z",
-  "updated_wib": "2026-12-14 03:52 WIB",
-  "wib_hour": 3.87,
+  "updated_utc": "2026-12-13T21:03:15Z",
+  "updated_wib": "2026-12-14 04:03 WIB",
+  "wib_hour": 4.05,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,10 +11,10 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 25.6,
-    "humidity_pct": 94.0,
+    "temp_c": 25.5,
+    "humidity_pct": 95.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 9.0,
+    "cloud_cover_pct": 10.0,
     "wind_kmh": 4.4,
     "condition": "clear",
     "desc_en": "Clear Sky",
@@ -22,12 +22,12 @@
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 64.7,
-    "pm10": 65.0,
-    "us_aqi": 122,
+    "pm2_5": 65.4,
+    "pm10": 65.4,
+    "us_aqi": 125,
     "category_en": "Unhealthy (Sensitive)",
     "category_id": "Tidak Sehat (Sensitif)",
-    "haze_factor": 0.555
+    "haze_factor": 0.568
   },
   "traffic": {
     "period_en": "Late Night Free-Flow",
