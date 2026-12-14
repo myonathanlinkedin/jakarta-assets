@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-13T21:22:03Z",
-  "updated_wib": "2026-12-14 04:22 WIB",
-  "wib_hour": 4.37,
+  "updated_utc": "2026-12-14T01:25:10Z",
+  "updated_wib": "2026-12-14 08:25 WIB",
+  "wib_hour": 8.42,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,30 +11,30 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 25.5,
-    "humidity_pct": 95.0,
+    "temp_c": 29.5,
+    "humidity_pct": 76.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 9.0,
-    "wind_kmh": 4.3,
+    "cloud_cover_pct": 30.0,
+    "wind_kmh": 1.0,
     "condition": "clear",
-    "desc_en": "Clear Sky",
-    "desc_id": "Cerah",
+    "desc_en": "Mainly Clear",
+    "desc_id": "Cerah Berawan",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 65.4,
-    "pm10": 65.4,
-    "us_aqi": 125,
-    "category_en": "Unhealthy (Sensitive)",
-    "category_id": "Tidak Sehat (Sensitif)",
-    "haze_factor": 0.568
+    "pm2_5": 77.1,
+    "pm10": 77.3,
+    "us_aqi": 155,
+    "category_en": "Unhealthy",
+    "category_id": "Tidak Sehat",
+    "haze_factor": 0.705
   },
   "traffic": {
-    "period_en": "Late Night Free-Flow",
-    "period_id": "Arus Lancar Malam",
-    "density": 0.34,
-    "speed_multiplier": 1.15,
+    "period_en": "Morning Rush Hour",
+    "period_id": "Jam Sibuk Pagi",
+    "density": 0.95,
+    "speed_multiplier": 0.58,
     "is_cfd": false
   },
-  "recommended_mood": "night"
+  "recommended_mood": "day"
 }
