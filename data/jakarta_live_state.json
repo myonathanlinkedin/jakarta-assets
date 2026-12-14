@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-14T01:25:10Z",
-  "updated_wib": "2026-12-14 08:25 WIB",
-  "wib_hour": 8.42,
+  "updated_utc": "2026-12-14T07:51:05Z",
+  "updated_wib": "2026-12-14 14:51 WIB",
+  "wib_hour": 14.85,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,30 +11,30 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 29.5,
-    "humidity_pct": 76.0,
+    "temp_c": 29.1,
+    "humidity_pct": 82.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 30.0,
-    "wind_kmh": 1.0,
-    "condition": "clear",
-    "desc_en": "Mainly Clear",
-    "desc_id": "Cerah Berawan",
-    "wetness": 0.18
+    "cloud_cover_pct": 98.0,
+    "wind_kmh": 3.4,
+    "condition": "rain",
+    "desc_en": "Light Drizzle",
+    "desc_id": "Gerimis Ringan",
+    "wetness": 0.43
   },
   "air_quality": {
-    "pm2_5": 77.1,
-    "pm10": 77.3,
+    "pm2_5": 16.5,
+    "pm10": 17.3,
     "us_aqi": 155,
     "category_en": "Unhealthy",
     "category_id": "Tidak Sehat",
     "haze_factor": 0.705
   },
   "traffic": {
-    "period_en": "Morning Rush Hour",
-    "period_id": "Jam Sibuk Pagi",
-    "density": 0.95,
-    "speed_multiplier": 0.58,
+    "period_en": "Midday Business Flow",
+    "period_id": "Arus Kerja Siang",
+    "density": 0.72,
+    "speed_multiplier": 0.8,
     "is_cfd": false
   },
-  "recommended_mood": "day"
+  "recommended_mood": "rain"
 }
