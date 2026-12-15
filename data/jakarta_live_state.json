@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-15T03:00:48Z",
-  "updated_wib": "2026-12-15 10:00 WIB",
-  "wib_hour": 10.0,
+  "updated_utc": "2026-12-15T04:00:46Z",
+  "updated_wib": "2026-12-15 11:00 WIB",
+  "wib_hour": 11.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 30.9,
-    "humidity_pct": 70.0,
-    "rain_mm": 0.08,
+    "temp_c": 30.6,
+    "humidity_pct": 74.0,
+    "rain_mm": 0.0,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 6.5,
+    "wind_kmh": 6.8,
     "condition": "rain",
-    "desc_en": "Moderate Drizzle",
-    "desc_id": "Gerimis",
-    "wetness": 0.443
+    "desc_en": "Light Drizzle",
+    "desc_id": "Gerimis Ringan",
+    "wetness": 0.43
   },
   "air_quality": {
-    "pm2_5": 20.0,
-    "pm10": 21.5,
-    "us_aqi": 98,
+    "pm2_5": 18.1,
+    "pm10": 19.0,
+    "us_aqi": 97,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.445
+    "haze_factor": 0.441
   },
   "traffic": {
     "period_en": "Midday Business Flow",
