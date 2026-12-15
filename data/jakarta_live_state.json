@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-15T11:00:47Z",
-  "updated_wib": "2026-12-15 18:00 WIB",
-  "wib_hour": 18.0,
+  "updated_utc": "2026-12-15T12:00:48Z",
+  "updated_wib": "2026-12-15 19:00 WIB",
+  "wib_hour": 19.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,19 +11,19 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 25.6,
+    "temp_c": 25.8,
     "humidity_pct": 96.0,
-    "rain_mm": 0.15,
-    "cloud_cover_pct": 100.0,
-    "wind_kmh": 2.9,
-    "condition": "storm",
-    "desc_en": "Thunderstorm",
-    "desc_id": "Badai Petir",
-    "wetness": 0.454
+    "rain_mm": 0.2,
+    "cloud_cover_pct": 98.0,
+    "wind_kmh": 1.9,
+    "condition": "rain",
+    "desc_en": "Rain Showers",
+    "desc_id": "Hujan Lokal",
+    "wetness": 0.462
   },
   "air_quality": {
-    "pm2_5": 36.4,
-    "pm10": 37.4,
+    "pm2_5": 41.3,
+    "pm10": 42.3,
     "us_aqi": 89,
     "category_en": "Moderate",
     "category_id": "Sedang",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-14 19:00",
-      "hour": 19,
-      "temp_c": 26.1,
-      "humidity_pct": 97,
-      "rain_mm": 0.4,
-      "cloud_pct": 100,
-      "wind_kmh": 6.2,
-      "condition": "rain",
-      "desc_en": "Rain Showers",
-      "desc_id": "Hujan Lokal",
-      "us_aqi": 152,
-      "pm2_5": 47.5,
-      "wetness": 0.43,
-      "haze": 0.69
-    },
     {
       "time_wib": "2026-12-14 20:00",
       "hour": 20,
@@ -420,6 +404,22 @@
       "us_aqi": 89,
       "pm2_5": 36.4,
       "wetness": 0.47,
+      "haze": 0.4
+    },
+    {
+      "time_wib": "2026-12-15 19:00",
+      "hour": 19,
+      "temp_c": 25.8,
+      "humidity_pct": 96,
+      "rain_mm": 0.8,
+      "cloud_pct": 98,
+      "wind_kmh": 1.9,
+      "condition": "rain",
+      "desc_en": "Rain Showers",
+      "desc_id": "Hujan Lokal",
+      "us_aqi": 89,
+      "pm2_5": 41.3,
+      "wetness": 0.5,
       "haze": 0.4
     }
   ]
