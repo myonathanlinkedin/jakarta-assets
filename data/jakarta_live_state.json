@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-15T02:00:58Z",
-  "updated_wib": "2026-12-15 09:00 WIB",
-  "wib_hour": 9.0,
+  "updated_utc": "2026-12-15T03:00:48Z",
+  "updated_wib": "2026-12-15 10:00 WIB",
+  "wib_hour": 10.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,29 +11,29 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 30.3,
+    "temp_c": 30.9,
     "humidity_pct": 70.0,
-    "rain_mm": 0.02,
-    "cloud_cover_pct": 99.0,
-    "wind_kmh": 4.8,
+    "rain_mm": 0.08,
+    "cloud_cover_pct": 100.0,
+    "wind_kmh": 6.5,
     "condition": "rain",
-    "desc_en": "Light Drizzle",
-    "desc_id": "Gerimis Ringan",
-    "wetness": 0.433
+    "desc_en": "Moderate Drizzle",
+    "desc_id": "Gerimis",
+    "wetness": 0.443
   },
   "air_quality": {
-    "pm2_5": 25.1,
-    "pm10": 27.2,
-    "us_aqi": 99,
+    "pm2_5": 20.0,
+    "pm10": 21.5,
+    "us_aqi": 98,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.45
+    "haze_factor": 0.445
   },
   "traffic": {
-    "period_en": "Morning Rush Hour",
-    "period_id": "Jam Sibuk Pagi",
-    "density": 0.95,
-    "speed_multiplier": 0.58,
+    "period_en": "Midday Business Flow",
+    "period_id": "Arus Kerja Siang",
+    "density": 0.72,
+    "speed_multiplier": 0.8,
     "is_cfd": false
   },
   "recommended_mood": "rain"
