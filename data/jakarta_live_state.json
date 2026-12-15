@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-15T13:00:52Z",
-  "updated_wib": "2026-12-15 20:00 WIB",
-  "wib_hour": 20.0,
+  "updated_utc": "2026-12-15T14:00:51Z",
+  "updated_wib": "2026-12-15 21:00 WIB",
+  "wib_hour": 21.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,49 +11,33 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 26.6,
+    "temp_c": 26.4,
     "humidity_pct": 92.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 80.0,
-    "wind_kmh": 4.9,
+    "cloud_cover_pct": 76.0,
+    "wind_kmh": 4.7,
     "condition": "cloudy",
-    "desc_en": "Overcast",
-    "desc_id": "Mendung",
+    "desc_en": "Partly Cloudy",
+    "desc_id": "Berawan",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 47.4,
-    "pm10": 48.2,
+    "pm2_5": 32.1,
+    "pm10": 32.8,
     "us_aqi": 89,
     "category_en": "Moderate",
     "category_id": "Sedang",
     "haze_factor": 0.405
   },
   "traffic": {
-    "period_en": "Evening Peak Congestion",
-    "period_id": "Jam Sibuk Sore",
-    "density": 1.0,
-    "speed_multiplier": 0.5,
+    "period_en": "Late Night Free-Flow",
+    "period_id": "Arus Lancar Malam",
+    "density": 0.34,
+    "speed_multiplier": 1.15,
     "is_cfd": false
   },
   "recommended_mood": "night",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-14 21:00",
-      "hour": 21,
-      "temp_c": 26.1,
-      "humidity_pct": 97,
-      "rain_mm": 0.4,
-      "cloud_pct": 100,
-      "wind_kmh": 4.2,
-      "condition": "rain",
-      "desc_en": "Dense Drizzle",
-      "desc_id": "Gerimis Lebat",
-      "us_aqi": 150,
-      "pm2_5": 40.6,
-      "wetness": 0.43,
-      "haze": 0.68
-    },
     {
       "time_wib": "2026-12-14 22:00",
       "hour": 22,
@@ -419,6 +403,22 @@
       "desc_id": "Mendung",
       "us_aqi": 89,
       "pm2_5": 47.4,
+      "wetness": 0.12,
+      "haze": 0.4
+    },
+    {
+      "time_wib": "2026-12-15 21:00",
+      "hour": 21,
+      "temp_c": 26.4,
+      "humidity_pct": 92,
+      "rain_mm": 0.0,
+      "cloud_pct": 76,
+      "wind_kmh": 4.7,
+      "condition": "cloudy",
+      "desc_en": "Partly Cloudy",
+      "desc_id": "Berawan",
+      "us_aqi": 89,
+      "pm2_5": 32.1,
       "wetness": 0.12,
       "haze": 0.4
     }
