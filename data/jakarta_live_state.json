@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-16T10:00:47Z",
-  "updated_wib": "2026-12-16 17:00 WIB",
-  "wib_hour": 17.0,
+  "updated_utc": "2026-12-16T11:01:01Z",
+  "updated_wib": "2026-12-16 18:01 WIB",
+  "wib_hour": 18.02,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 26.1,
-    "humidity_pct": 94.0,
-    "rain_mm": 0.3,
+    "temp_c": 25.8,
+    "humidity_pct": 95.0,
+    "rain_mm": 0.23,
     "cloud_cover_pct": 99.0,
-    "wind_kmh": 7.8,
+    "wind_kmh": 5.0,
     "condition": "rain",
-    "desc_en": "Dense Drizzle",
-    "desc_id": "Gerimis Lebat",
-    "wetness": 0.478
+    "desc_en": "Moderate Drizzle",
+    "desc_id": "Gerimis",
+    "wetness": 0.467
   },
   "air_quality": {
-    "pm2_5": 35.5,
-    "pm10": 35.6,
-    "us_aqi": 93,
+    "pm2_5": 57.0,
+    "pm10": 57.2,
+    "us_aqi": 95,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.423
+    "haze_factor": 0.432
   },
   "traffic": {
     "period_en": "Evening Peak Congestion",
@@ -39,25 +39,9 @@
   "recommended_mood": "rain",
   "hourly_timeline": [
     {
-      "time_wib": "2026-12-15 18:00",
-      "hour": 18,
-      "temp_c": 27.4,
-      "humidity_pct": 89,
-      "rain_mm": 0.4,
-      "cloud_pct": 74,
-      "wind_kmh": 4.5,
-      "condition": "rain",
-      "desc_en": "Light Drizzle",
-      "desc_id": "Gerimis Ringan",
-      "us_aqi": 89,
-      "pm2_5": 36.4,
-      "wetness": 0.43,
-      "haze": 0.4
-    },
-    {
       "time_wib": "2026-12-15 19:00",
       "hour": 19,
-      "temp_c": 26.5,
+      "temp_c": 26.4,
       "humidity_pct": 97,
       "rain_mm": 0.1,
       "cloud_pct": 95,
@@ -73,7 +57,7 @@
     {
       "time_wib": "2026-12-15 20:00",
       "hour": 20,
-      "temp_c": 26.5,
+      "temp_c": 26.4,
       "humidity_pct": 96,
       "rain_mm": 0.5,
       "cloud_pct": 99,
@@ -89,7 +73,7 @@
     {
       "time_wib": "2026-12-15 21:00",
       "hour": 21,
-      "temp_c": 26.5,
+      "temp_c": 26.4,
       "humidity_pct": 95,
       "rain_mm": 0.1,
       "cloud_pct": 100,
@@ -105,7 +89,7 @@
     {
       "time_wib": "2026-12-15 22:00",
       "hour": 22,
-      "temp_c": 26.5,
+      "temp_c": 26.4,
       "humidity_pct": 95,
       "rain_mm": 0.0,
       "cloud_pct": 100,
@@ -121,7 +105,7 @@
     {
       "time_wib": "2026-12-15 23:00",
       "hour": 23,
-      "temp_c": 26.4,
+      "temp_c": 26.3,
       "humidity_pct": 96,
       "rain_mm": 0.0,
       "cloud_pct": 99,
@@ -137,7 +121,7 @@
     {
       "time_wib": "2026-12-16 00:00",
       "hour": 0,
-      "temp_c": 26.6,
+      "temp_c": 26.5,
       "humidity_pct": 95,
       "rain_mm": 0.1,
       "cloud_pct": 100,
@@ -153,7 +137,7 @@
     {
       "time_wib": "2026-12-16 01:00",
       "hour": 1,
-      "temp_c": 27.2,
+      "temp_c": 27.1,
       "humidity_pct": 89,
       "rain_mm": 0.0,
       "cloud_pct": 100,
@@ -169,7 +153,7 @@
     {
       "time_wib": "2026-12-16 02:00",
       "hour": 2,
-      "temp_c": 26.8,
+      "temp_c": 26.7,
       "humidity_pct": 92,
       "rain_mm": 0.0,
       "cloud_pct": 97,
@@ -185,7 +169,7 @@
     {
       "time_wib": "2026-12-16 03:00",
       "hour": 3,
-      "temp_c": 26.6,
+      "temp_c": 26.5,
       "humidity_pct": 93,
       "rain_mm": 0.0,
       "cloud_pct": 79,
@@ -201,7 +185,7 @@
     {
       "time_wib": "2026-12-16 04:00",
       "hour": 4,
-      "temp_c": 26.3,
+      "temp_c": 26.2,
       "humidity_pct": 94,
       "rain_mm": 0.0,
       "cloud_pct": 86,
@@ -217,7 +201,7 @@
     {
       "time_wib": "2026-12-16 05:00",
       "hour": 5,
-      "temp_c": 26.2,
+      "temp_c": 26.1,
       "humidity_pct": 95,
       "rain_mm": 0.0,
       "cloud_pct": 82,
@@ -233,7 +217,7 @@
     {
       "time_wib": "2026-12-16 06:00",
       "hour": 6,
-      "temp_c": 26.3,
+      "temp_c": 26.2,
       "humidity_pct": 94,
       "rain_mm": 0.0,
       "cloud_pct": 80,
@@ -249,7 +233,7 @@
     {
       "time_wib": "2026-12-16 07:00",
       "hour": 7,
-      "temp_c": 27.8,
+      "temp_c": 27.7,
       "humidity_pct": 93,
       "rain_mm": 0.0,
       "cloud_pct": 72,
@@ -265,7 +249,7 @@
     {
       "time_wib": "2026-12-16 08:00",
       "hour": 8,
-      "temp_c": 29.1,
+      "temp_c": 29.0,
       "humidity_pct": 84,
       "rain_mm": 0.0,
       "cloud_pct": 50,
@@ -281,7 +265,7 @@
     {
       "time_wib": "2026-12-16 09:00",
       "hour": 9,
-      "temp_c": 30.8,
+      "temp_c": 30.7,
       "humidity_pct": 74,
       "rain_mm": 0.0,
       "cloud_pct": 53,
@@ -297,7 +281,7 @@
     {
       "time_wib": "2026-12-16 10:00",
       "hour": 10,
-      "temp_c": 31.9,
+      "temp_c": 31.8,
       "humidity_pct": 68,
       "rain_mm": 0.0,
       "cloud_pct": 77,
@@ -313,7 +297,7 @@
     {
       "time_wib": "2026-12-16 11:00",
       "hour": 11,
-      "temp_c": 32.0,
+      "temp_c": 31.9,
       "humidity_pct": 69,
       "rain_mm": 0.0,
       "cloud_pct": 90,
@@ -329,7 +313,7 @@
     {
       "time_wib": "2026-12-16 12:00",
       "hour": 12,
-      "temp_c": 32.3,
+      "temp_c": 32.2,
       "humidity_pct": 67,
       "rain_mm": 0.0,
       "cloud_pct": 99,
@@ -345,7 +329,7 @@
     {
       "time_wib": "2026-12-16 13:00",
       "hour": 13,
-      "temp_c": 29.0,
+      "temp_c": 28.9,
       "humidity_pct": 82,
       "rain_mm": 0.9,
       "cloud_pct": 100,
@@ -361,7 +345,7 @@
     {
       "time_wib": "2026-12-16 14:00",
       "hour": 14,
-      "temp_c": 29.1,
+      "temp_c": 29.0,
       "humidity_pct": 83,
       "rain_mm": 1.7,
       "cloud_pct": 75,
@@ -377,7 +361,7 @@
     {
       "time_wib": "2026-12-16 15:00",
       "hour": 15,
-      "temp_c": 27.9,
+      "temp_c": 27.8,
       "humidity_pct": 85,
       "rain_mm": 0.3,
       "cloud_pct": 99,
@@ -393,7 +377,7 @@
     {
       "time_wib": "2026-12-16 16:00",
       "hour": 16,
-      "temp_c": 26.8,
+      "temp_c": 26.7,
       "humidity_pct": 90,
       "rain_mm": 1.4,
       "cloud_pct": 98,
@@ -409,7 +393,7 @@
     {
       "time_wib": "2026-12-16 17:00",
       "hour": 17,
-      "temp_c": 26.1,
+      "temp_c": 26.0,
       "humidity_pct": 94,
       "rain_mm": 1.2,
       "cloud_pct": 99,
@@ -421,6 +405,22 @@
       "pm2_5": 35.5,
       "wetness": 0.56,
       "haze": 0.42
+    },
+    {
+      "time_wib": "2026-12-16 18:00",
+      "hour": 18,
+      "temp_c": 25.8,
+      "humidity_pct": 95,
+      "rain_mm": 0.9,
+      "cloud_pct": 99,
+      "wind_kmh": 5.0,
+      "condition": "rain",
+      "desc_en": "Moderate Drizzle",
+      "desc_id": "Gerimis",
+      "us_aqi": 95,
+      "pm2_5": 57.0,
+      "wetness": 0.51,
+      "haze": 0.43
     }
   ]
 }
