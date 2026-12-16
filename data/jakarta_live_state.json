@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-16T15:08:11Z",
-  "updated_wib": "2026-12-16 22:08 WIB",
-  "wib_hour": 22.13,
+  "updated_utc": "2026-12-16T16:00:50Z",
+  "updated_wib": "2026-12-16 23:00 WIB",
+  "wib_hour": 23.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 27.7,
-    "humidity_pct": 90.0,
+    "temp_c": 27.5,
+    "humidity_pct": 91.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 68.0,
-    "wind_kmh": 1.5,
+    "cloud_cover_pct": 93.0,
+    "wind_kmh": 0.5,
     "condition": "cloudy",
-    "desc_en": "Partly Cloudy",
-    "desc_id": "Berawan",
+    "desc_en": "Overcast",
+    "desc_id": "Mendung",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 63.3,
-    "pm10": 63.3,
-    "us_aqi": 100,
-    "category_en": "Moderate",
-    "category_id": "Sedang",
-    "haze_factor": 0.455
+    "pm2_5": 73.8,
+    "pm10": 73.8,
+    "us_aqi": 103,
+    "category_en": "Unhealthy (Sensitive)",
+    "category_id": "Tidak Sehat (Sensitif)",
+    "haze_factor": 0.468
   },
   "traffic": {
     "period_en": "Late Night Free-Flow",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "night",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-15 23:00",
-      "hour": 23,
-      "temp_c": 26.3,
-      "humidity_pct": 96,
-      "rain_mm": 0.0,
-      "cloud_pct": 99,
-      "wind_kmh": 5.1,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 88,
-      "pm2_5": 36.1,
-      "wetness": 0.12,
-      "haze": 0.4
-    },
     {
       "time_wib": "2026-12-16 00:00",
       "hour": 0,
@@ -421,6 +405,22 @@
       "pm2_5": 63.3,
       "wetness": 0.12,
       "haze": 0.45
+    },
+    {
+      "time_wib": "2026-12-16 23:00",
+      "hour": 23,
+      "temp_c": 27.5,
+      "humidity_pct": 91,
+      "rain_mm": 0.0,
+      "cloud_pct": 93,
+      "wind_kmh": 0.5,
+      "condition": "cloudy",
+      "desc_en": "Overcast",
+      "desc_id": "Mendung",
+      "us_aqi": 103,
+      "pm2_5": 73.8,
+      "wetness": 0.12,
+      "haze": 0.47
     }
   ]
 }
