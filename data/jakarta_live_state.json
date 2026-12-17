@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-17T12:31:43Z",
-  "updated_wib": "2026-12-17 19:31 WIB",
-  "wib_hour": 19.52,
+  "updated_utc": "2026-12-17T13:00:47Z",
+  "updated_wib": "2026-12-17 20:00 WIB",
+  "wib_hour": 20.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 26.2,
-    "humidity_pct": 96.0,
+    "temp_c": 25.7,
+    "humidity_pct": 97.0,
     "rain_mm": 0.28,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 5.1,
+    "wind_kmh": 4.7,
     "condition": "storm",
-    "desc_en": "Thunderstorm",
-    "desc_id": "Badai Petir",
+    "desc_en": "Heavy Showers",
+    "desc_id": "Hujan Deras",
     "wetness": 0.475
   },
   "air_quality": {
-    "pm2_5": 81.0,
-    "pm10": 82.2,
-    "us_aqi": 120,
+    "pm2_5": 84.3,
+    "pm10": 85.0,
+    "us_aqi": 122,
     "category_en": "Unhealthy (Sensitive)",
     "category_id": "Tidak Sehat (Sensitif)",
-    "haze_factor": 0.545
+    "haze_factor": 0.555
   },
   "traffic": {
     "period_en": "Evening Peak Congestion",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-16 20:00",
-      "hour": 20,
-      "temp_c": 26.4,
-      "humidity_pct": 94,
-      "rain_mm": 1.5,
-      "cloud_pct": 100,
-      "wind_kmh": 4.1,
-      "condition": "rain",
-      "desc_en": "Rain Showers",
-      "desc_id": "Hujan Lokal",
-      "us_aqi": 98,
-      "pm2_5": 60.1,
-      "wetness": 0.61,
-      "haze": 0.45
-    },
     {
       "time_wib": "2026-12-16 21:00",
       "hour": 21,
@@ -420,6 +404,22 @@
       "us_aqi": 120,
       "pm2_5": 81.0,
       "wetness": 0.43,
+      "haze": 0.55
+    },
+    {
+      "time_wib": "2026-12-17 20:00",
+      "hour": 20,
+      "temp_c": 25.7,
+      "humidity_pct": 97,
+      "rain_mm": 1.1,
+      "cloud_pct": 100,
+      "wind_kmh": 4.7,
+      "condition": "storm",
+      "desc_en": "Heavy Showers",
+      "desc_id": "Hujan Deras",
+      "us_aqi": 122,
+      "pm2_5": 84.3,
+      "wetness": 0.55,
       "haze": 0.55
     }
   ]
