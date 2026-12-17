@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-17T10:00:48Z",
-  "updated_wib": "2026-12-17 17:00 WIB",
-  "wib_hour": 17.0,
+  "updated_utc": "2026-12-17T11:00:58Z",
+  "updated_wib": "2026-12-17 18:00 WIB",
+  "wib_hour": 18.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,19 +11,19 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 29.2,
-    "humidity_pct": 83.0,
-    "rain_mm": 0.0,
-    "cloud_cover_pct": 99.0,
-    "wind_kmh": 0.8,
-    "condition": "rain",
-    "desc_en": "Light Drizzle",
-    "desc_id": "Gerimis Ringan",
-    "wetness": 0.43
+    "temp_c": 27.3,
+    "humidity_pct": 93.0,
+    "rain_mm": 0.15,
+    "cloud_cover_pct": 98.0,
+    "wind_kmh": 4.6,
+    "condition": "storm",
+    "desc_en": "Thunderstorm",
+    "desc_id": "Badai Petir",
+    "wetness": 0.454
   },
   "air_quality": {
-    "pm2_5": 31.5,
-    "pm10": 31.7,
+    "pm2_5": 48.1,
+    "pm10": 48.2,
     "us_aqi": 121,
     "category_en": "Unhealthy (Sensitive)",
     "category_id": "Tidak Sehat (Sensitif)",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-16 18:00",
-      "hour": 18,
-      "temp_c": 28.4,
-      "humidity_pct": 85,
-      "rain_mm": 0.0,
-      "cloud_pct": 91,
-      "wind_kmh": 1.1,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 95,
-      "pm2_5": 57.0,
-      "wetness": 0.12,
-      "haze": 0.43
-    },
     {
       "time_wib": "2026-12-16 19:00",
       "hour": 19,
@@ -420,6 +404,22 @@
       "us_aqi": 121,
       "pm2_5": 31.5,
       "wetness": 0.37,
+      "haze": 0.55
+    },
+    {
+      "time_wib": "2026-12-17 18:00",
+      "hour": 18,
+      "temp_c": 27.3,
+      "humidity_pct": 93,
+      "rain_mm": 0.6,
+      "cloud_pct": 98,
+      "wind_kmh": 4.6,
+      "condition": "storm",
+      "desc_en": "Thunderstorm",
+      "desc_id": "Badai Petir",
+      "us_aqi": 121,
+      "pm2_5": 48.1,
+      "wetness": 0.47,
       "haze": 0.55
     }
   ]
