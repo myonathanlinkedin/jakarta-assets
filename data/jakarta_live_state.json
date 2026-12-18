@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-18T06:00:44Z",
-  "updated_wib": "2026-12-18 13:00 WIB",
-  "wib_hour": 13.0,
+  "updated_utc": "2026-12-18T07:00:53Z",
+  "updated_wib": "2026-12-18 14:00 WIB",
+  "wib_hour": 14.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,49 +11,33 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 28.2,
-    "humidity_pct": 83.0,
-    "rain_mm": 0.0,
-    "cloud_cover_pct": 98.0,
-    "wind_kmh": 12.1,
-    "condition": "storm",
-    "desc_en": "Thunderstorm",
-    "desc_id": "Badai Petir",
-    "wetness": 0.43
+    "temp_c": 28.7,
+    "humidity_pct": 81.0,
+    "rain_mm": 0.52,
+    "cloud_cover_pct": 99.0,
+    "wind_kmh": 5.9,
+    "condition": "rain",
+    "desc_en": "Rain Showers",
+    "desc_id": "Hujan Lokal",
+    "wetness": 0.513
   },
   "air_quality": {
     "pm2_5": 19.8,
     "pm10": 20.0,
-    "us_aqi": 127,
+    "us_aqi": 126,
     "category_en": "Unhealthy (Sensitive)",
     "category_id": "Tidak Sehat (Sensitif)",
-    "haze_factor": 0.577
+    "haze_factor": 0.573
   },
   "traffic": {
     "period_en": "Midday Business Flow",
     "period_id": "Arus Kerja Siang",
     "density": 0.72,
-    "speed_multiplier": 0.8,
+    "speed_multiplier": 0.672,
     "is_cfd": false
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-17 14:00",
-      "hour": 14,
-      "temp_c": 31.7,
-      "humidity_pct": 69,
-      "rain_mm": 0.0,
-      "cloud_pct": 92,
-      "wind_kmh": 7.0,
-      "condition": "rain",
-      "desc_en": "Light Drizzle",
-      "desc_id": "Gerimis Ringan",
-      "us_aqi": 123,
-      "pm2_5": 20.4,
-      "wetness": 0.37,
-      "haze": 0.56
-    },
     {
       "time_wib": "2026-12-17 15:00",
       "hour": 15,
@@ -421,6 +405,22 @@
       "pm2_5": 19.8,
       "wetness": 0.37,
       "haze": 0.58
+    },
+    {
+      "time_wib": "2026-12-18 14:00",
+      "hour": 14,
+      "temp_c": 28.7,
+      "humidity_pct": 81,
+      "rain_mm": 2.1,
+      "cloud_pct": 99,
+      "wind_kmh": 5.9,
+      "condition": "rain",
+      "desc_en": "Rain Showers",
+      "desc_id": "Hujan Lokal",
+      "us_aqi": 126,
+      "pm2_5": 19.8,
+      "wetness": 0.71,
+      "haze": 0.57
     }
   ]
 }
