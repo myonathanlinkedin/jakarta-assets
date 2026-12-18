@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-18T12:06:53Z",
-  "updated_wib": "2026-12-18 19:06 WIB",
-  "wib_hour": 19.1,
+  "updated_utc": "2026-12-18T13:00:46Z",
+  "updated_wib": "2026-12-18 20:00 WIB",
+  "wib_hour": 20.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,19 +11,19 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 28.2,
-    "humidity_pct": 85.0,
+    "temp_c": 27.9,
+    "humidity_pct": 88.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 100.0,
-    "wind_kmh": 3.6,
+    "cloud_cover_pct": 99.0,
+    "wind_kmh": 3.8,
     "condition": "cloudy",
     "desc_en": "Overcast",
     "desc_id": "Mendung",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 54.6,
-    "pm10": 54.7,
+    "pm2_5": 60.5,
+    "pm10": 60.8,
     "us_aqi": 116,
     "category_en": "Unhealthy (Sensitive)",
     "category_id": "Tidak Sehat (Sensitif)",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "night",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-17 20:00",
-      "hour": 20,
-      "temp_c": 27.0,
-      "humidity_pct": 97,
-      "rain_mm": 0.4,
-      "cloud_pct": 100,
-      "wind_kmh": 4.0,
-      "condition": "rain",
-      "desc_en": "Moderate Drizzle",
-      "desc_id": "Gerimis",
-      "us_aqi": 119,
-      "pm2_5": 57.4,
-      "wetness": 0.43,
-      "haze": 0.54
-    },
     {
       "time_wib": "2026-12-17 21:00",
       "hour": 21,
@@ -419,6 +403,22 @@
       "desc_id": "Mendung",
       "us_aqi": 116,
       "pm2_5": 54.6,
+      "wetness": 0.12,
+      "haze": 0.53
+    },
+    {
+      "time_wib": "2026-12-18 20:00",
+      "hour": 20,
+      "temp_c": 27.9,
+      "humidity_pct": 88,
+      "rain_mm": 0.0,
+      "cloud_pct": 99,
+      "wind_kmh": 3.8,
+      "condition": "cloudy",
+      "desc_en": "Overcast",
+      "desc_id": "Mendung",
+      "us_aqi": 116,
+      "pm2_5": 60.5,
       "wetness": 0.12,
       "haze": 0.53
     }
