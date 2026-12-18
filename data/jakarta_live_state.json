@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-18T03:00:51Z",
-  "updated_wib": "2026-12-18 10:00 WIB",
-  "wib_hour": 10.0,
+  "updated_utc": "2026-12-18T04:00:48Z",
+  "updated_wib": "2026-12-18 11:00 WIB",
+  "wib_hour": 11.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 30.6,
-    "humidity_pct": 70.0,
+    "temp_c": 31.6,
+    "humidity_pct": 64.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 91.0,
-    "wind_kmh": 5.6,
+    "cloud_cover_pct": 88.0,
+    "wind_kmh": 6.3,
     "condition": "cloudy",
     "desc_en": "Overcast",
     "desc_id": "Mendung",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 23.5,
-    "pm10": 24.8,
-    "us_aqi": 129,
+    "pm2_5": 21.7,
+    "pm10": 22.5,
+    "us_aqi": 128,
     "category_en": "Unhealthy (Sensitive)",
     "category_id": "Tidak Sehat (Sensitif)",
-    "haze_factor": 0.586
+    "haze_factor": 0.582
   },
   "traffic": {
     "period_en": "Midday Business Flow",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "day",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-17 11:00",
-      "hour": 11,
-      "temp_c": 30.9,
-      "humidity_pct": 72,
-      "rain_mm": 0.0,
-      "cloud_pct": 98,
-      "wind_kmh": 4.1,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 121,
-      "pm2_5": 27.0,
-      "wetness": 0.12,
-      "haze": 0.55
-    },
     {
       "time_wib": "2026-12-17 12:00",
       "hour": 12,
@@ -421,6 +405,22 @@
       "pm2_5": 23.5,
       "wetness": 0.12,
       "haze": 0.59
+    },
+    {
+      "time_wib": "2026-12-18 11:00",
+      "hour": 11,
+      "temp_c": 31.6,
+      "humidity_pct": 64,
+      "rain_mm": 0.0,
+      "cloud_pct": 88,
+      "wind_kmh": 6.3,
+      "condition": "cloudy",
+      "desc_en": "Overcast",
+      "desc_id": "Mendung",
+      "us_aqi": 128,
+      "pm2_5": 21.7,
+      "wetness": 0.12,
+      "haze": 0.58
     }
   ]
 }
