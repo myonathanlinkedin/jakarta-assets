@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-18T21:00:46Z",
-  "updated_wib": "2026-12-19 04:00 WIB",
-  "wib_hour": 4.0,
+  "updated_utc": "2026-12-18T22:00:50Z",
+  "updated_wib": "2026-12-19 05:00 WIB",
+  "wib_hour": 5.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 26.1,
-    "humidity_pct": 90.0,
+    "temp_c": 26.0,
+    "humidity_pct": 91.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 81.0,
-    "wind_kmh": 6.0,
+    "cloud_cover_pct": 96.0,
+    "wind_kmh": 5.1,
     "condition": "cloudy",
     "desc_en": "Overcast",
     "desc_id": "Mendung",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 70.8,
-    "pm10": 71.5,
-    "us_aqi": 125,
+    "pm2_5": 69.2,
+    "pm10": 69.8,
+    "us_aqi": 120,
     "category_en": "Unhealthy (Sensitive)",
     "category_id": "Tidak Sehat (Sensitif)",
-    "haze_factor": 0.568
+    "haze_factor": 0.545
   },
   "traffic": {
     "period_en": "Weekend Flow",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "night",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-18 05:00",
-      "hour": 5,
-      "temp_c": 25.5,
-      "humidity_pct": 94,
-      "rain_mm": 0.0,
-      "cloud_pct": 99,
-      "wind_kmh": 7.3,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 129,
-      "pm2_5": 49.4,
-      "wetness": 0.12,
-      "haze": 0.59
-    },
     {
       "time_wib": "2026-12-18 06:00",
       "hour": 6,
@@ -274,7 +258,7 @@
       "desc_en": "Overcast",
       "desc_id": "Mendung",
       "us_aqi": 116,
-      "pm2_5": 54.6,
+      "pm2_5": 54.1,
       "wetness": 0.12,
       "haze": 0.53
     },
@@ -290,7 +274,7 @@
       "desc_en": "Overcast",
       "desc_id": "Mendung",
       "us_aqi": 116,
-      "pm2_5": 60.5,
+      "pm2_5": 57.2,
       "wetness": 0.12,
       "haze": 0.53
     },
@@ -306,7 +290,7 @@
       "desc_en": "Overcast",
       "desc_id": "Mendung",
       "us_aqi": 116,
-      "pm2_5": 64.5,
+      "pm2_5": 66.6,
       "wetness": 0.12,
       "haze": 0.53
     },
@@ -322,7 +306,7 @@
       "desc_en": "Overcast",
       "desc_id": "Mendung",
       "us_aqi": 116,
-      "pm2_5": 70.1,
+      "pm2_5": 78.0,
       "wetness": 0.12,
       "haze": 0.53
     },
@@ -337,10 +321,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 115,
+      "us_aqi": 116,
       "pm2_5": 77.5,
       "wetness": 0.12,
-      "haze": 0.52
+      "haze": 0.53
     },
     {
       "time_wib": "2026-12-19 00:00",
@@ -353,8 +337,8 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 114,
-      "pm2_5": 86.4,
+      "us_aqi": 115,
+      "pm2_5": 71.9,
       "wetness": 0.12,
       "haze": 0.52
     },
@@ -369,10 +353,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 114,
-      "pm2_5": 91.3,
+      "us_aqi": 113,
+      "pm2_5": 69.6,
       "wetness": 0.12,
-      "haze": 0.52
+      "haze": 0.51
     },
     {
       "time_wib": "2026-12-19 02:00",
@@ -385,10 +369,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 117,
-      "pm2_5": 92.7,
+      "us_aqi": 114,
+      "pm2_5": 66.8,
       "wetness": 0.12,
-      "haze": 0.53
+      "haze": 0.52
     },
     {
       "time_wib": "2026-12-19 03:00",
@@ -401,10 +385,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 121,
-      "pm2_5": 80.8,
+      "us_aqi": 115,
+      "pm2_5": 70.1,
       "wetness": 0.12,
-      "haze": 0.55
+      "haze": 0.52
     },
     {
       "time_wib": "2026-12-19 04:00",
@@ -417,10 +401,26 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 125,
-      "pm2_5": 70.8,
+      "us_aqi": 118,
+      "pm2_5": 70.3,
       "wetness": 0.12,
-      "haze": 0.57
+      "haze": 0.54
+    },
+    {
+      "time_wib": "2026-12-19 05:00",
+      "hour": 5,
+      "temp_c": 26.0,
+      "humidity_pct": 91,
+      "rain_mm": 0.0,
+      "cloud_pct": 96,
+      "wind_kmh": 5.1,
+      "condition": "cloudy",
+      "desc_en": "Overcast",
+      "desc_id": "Mendung",
+      "us_aqi": 120,
+      "pm2_5": 69.2,
+      "wetness": 0.12,
+      "haze": 0.55
     }
   ]
 }
