@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-19T10:00:44Z",
-  "updated_wib": "2026-12-19 17:00 WIB",
-  "wib_hour": 17.0,
+  "updated_utc": "2026-12-19T11:00:49Z",
+  "updated_wib": "2026-12-19 18:00 WIB",
+  "wib_hour": 18.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 28.6,
-    "humidity_pct": 84.0,
-    "rain_mm": 0.13,
-    "cloud_cover_pct": 99.0,
+    "temp_c": 28.2,
+    "humidity_pct": 87.0,
+    "rain_mm": 0.03,
+    "cloud_cover_pct": 100.0,
     "wind_kmh": 3.6,
     "condition": "rain",
-    "desc_en": "Moderate Drizzle",
-    "desc_id": "Gerimis",
-    "wetness": 0.451
+    "desc_en": "Light Drizzle",
+    "desc_id": "Gerimis Ringan",
+    "wetness": 0.435
   },
   "air_quality": {
-    "pm2_5": 46.7,
-    "pm10": 47.0,
-    "us_aqi": 133,
+    "pm2_5": 57.9,
+    "pm10": 58.2,
+    "us_aqi": 136,
     "category_en": "Unhealthy (Sensitive)",
     "category_id": "Tidak Sehat (Sensitif)",
-    "haze_factor": 0.605
+    "haze_factor": 0.618
   },
   "traffic": {
     "period_en": "Weekend Flow",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-18 18:00",
-      "hour": 18,
-      "temp_c": 28.3,
-      "humidity_pct": 84,
-      "rain_mm": 0.0,
-      "cloud_pct": 100,
-      "wind_kmh": 5.5,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 116,
-      "pm2_5": 39.7,
-      "wetness": 0.12,
-      "haze": 0.53
-    },
     {
       "time_wib": "2026-12-18 19:00",
       "hour": 19,
@@ -421,6 +405,22 @@
       "pm2_5": 46.7,
       "wetness": 0.45,
       "haze": 0.6
+    },
+    {
+      "time_wib": "2026-12-19 18:00",
+      "hour": 18,
+      "temp_c": 28.2,
+      "humidity_pct": 87,
+      "rain_mm": 0.1,
+      "cloud_pct": 100,
+      "wind_kmh": 3.6,
+      "condition": "rain",
+      "desc_en": "Light Drizzle",
+      "desc_id": "Gerimis Ringan",
+      "us_aqi": 136,
+      "pm2_5": 57.9,
+      "wetness": 0.39,
+      "haze": 0.62
     }
   ]
 }
