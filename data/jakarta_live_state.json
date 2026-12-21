@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-21T15:00:49Z",
-  "updated_wib": "2026-12-21 22:00 WIB",
-  "wib_hour": 22.0,
+  "updated_utc": "2026-12-21T16:00:47Z",
+  "updated_wib": "2026-12-21 23:00 WIB",
+  "wib_hour": 23.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -15,15 +15,15 @@
     "humidity_pct": 87.0,
     "rain_mm": 0.0,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 9.4,
+    "wind_kmh": 9.9,
     "condition": "cloudy",
     "desc_en": "Overcast",
     "desc_id": "Mendung",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 31.0,
-    "pm10": 32.8,
+    "pm2_5": 28.6,
+    "pm10": 30.6,
     "us_aqi": 78,
     "category_en": "Moderate",
     "category_id": "Sedang",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "night",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-20 23:00",
-      "hour": 23,
-      "temp_c": 26.5,
-      "humidity_pct": 97,
-      "rain_mm": 0.0,
-      "cloud_pct": 99,
-      "wind_kmh": 5.3,
-      "condition": "storm",
-      "desc_en": "Thunderstorm",
-      "desc_id": "Badai Petir",
-      "us_aqi": 138,
-      "pm2_5": 25.6,
-      "wetness": 0.37,
-      "haze": 0.63
-    },
     {
       "time_wib": "2026-12-21 00:00",
       "hour": 0,
@@ -419,6 +403,22 @@
       "desc_id": "Mendung",
       "us_aqi": 78,
       "pm2_5": 31.0,
+      "wetness": 0.12,
+      "haze": 0.35
+    },
+    {
+      "time_wib": "2026-12-21 23:00",
+      "hour": 23,
+      "temp_c": 26.1,
+      "humidity_pct": 87,
+      "rain_mm": 0.0,
+      "cloud_pct": 100,
+      "wind_kmh": 9.9,
+      "condition": "cloudy",
+      "desc_en": "Overcast",
+      "desc_id": "Mendung",
+      "us_aqi": 78,
+      "pm2_5": 28.6,
       "wetness": 0.12,
       "haze": 0.35
     }
