@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-21T08:00:53Z",
-  "updated_wib": "2026-12-21 15:00 WIB",
-  "wib_hour": 15.0,
+  "updated_utc": "2026-12-21T09:00:48Z",
+  "updated_wib": "2026-12-21 16:00 WIB",
+  "wib_hour": 16.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 28.3,
-    "humidity_pct": 85.0,
-    "rain_mm": 0.1,
+    "temp_c": 26.2,
+    "humidity_pct": 91.0,
+    "rain_mm": 0.13,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 9.2,
+    "wind_kmh": 11.1,
     "condition": "rain",
-    "desc_en": "Light Drizzle",
-    "desc_id": "Gerimis Ringan",
-    "wetness": 0.446
+    "desc_en": "Rain Showers",
+    "desc_id": "Hujan Lokal",
+    "wetness": 0.451
   },
   "air_quality": {
-    "pm2_5": 18.9,
-    "pm10": 19.2,
-    "us_aqi": 75,
+    "pm2_5": 19.9,
+    "pm10": 20.3,
+    "us_aqi": 74,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.341
+    "haze_factor": 0.336
   },
   "traffic": {
     "period_en": "Midday Business Flow",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-20 16:00",
-      "hour": 16,
-      "temp_c": 28.2,
-      "humidity_pct": 84,
-      "rain_mm": 0.9,
-      "cloud_pct": 95,
-      "wind_kmh": 8.2,
-      "condition": "rain",
-      "desc_en": "Moderate Drizzle",
-      "desc_id": "Gerimis",
-      "us_aqi": 152,
-      "pm2_5": 26.3,
-      "wetness": 0.51,
-      "haze": 0.69
-    },
     {
       "time_wib": "2026-12-20 17:00",
       "hour": 17,
@@ -420,6 +404,22 @@
       "us_aqi": 75,
       "pm2_5": 18.9,
       "wetness": 0.43,
+      "haze": 0.34
+    },
+    {
+      "time_wib": "2026-12-21 16:00",
+      "hour": 16,
+      "temp_c": 26.2,
+      "humidity_pct": 91,
+      "rain_mm": 0.5,
+      "cloud_pct": 100,
+      "wind_kmh": 11.1,
+      "condition": "rain",
+      "desc_en": "Rain Showers",
+      "desc_id": "Hujan Lokal",
+      "us_aqi": 74,
+      "pm2_5": 19.9,
+      "wetness": 0.45,
       "haze": 0.34
     }
   ]
