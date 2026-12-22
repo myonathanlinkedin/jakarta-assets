@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-21T23:00:55Z",
-  "updated_wib": "2026-12-22 06:00 WIB",
-  "wib_hour": 6.0,
+  "updated_utc": "2026-12-22T00:01:03Z",
+  "updated_wib": "2026-12-22 07:01 WIB",
+  "wib_hour": 7.02,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,49 +11,33 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 25.1,
-    "humidity_pct": 91.0,
-    "rain_mm": 0.08,
-    "cloud_cover_pct": 100.0,
-    "wind_kmh": 7.4,
-    "condition": "rain",
-    "desc_en": "Light Drizzle",
-    "desc_id": "Gerimis Ringan",
-    "wetness": 0.443
+    "temp_c": 25.3,
+    "humidity_pct": 92.0,
+    "rain_mm": 0.0,
+    "cloud_cover_pct": 99.0,
+    "wind_kmh": 6.5,
+    "condition": "cloudy",
+    "desc_en": "Overcast",
+    "desc_id": "Mendung",
+    "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 18.0,
-    "pm10": 19.7,
-    "us_aqi": 79,
+    "pm2_5": 23.5,
+    "pm10": 25.2,
+    "us_aqi": 80,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.359
+    "haze_factor": 0.364
   },
   "traffic": {
-    "period_en": "Late Night Free-Flow",
-    "period_id": "Arus Lancar Malam",
-    "density": 0.34,
-    "speed_multiplier": 1.15,
+    "period_en": "Morning Rush Hour",
+    "period_id": "Jam Sibuk Pagi",
+    "density": 0.95,
+    "speed_multiplier": 0.58,
     "is_cfd": false
   },
-  "recommended_mood": "rain",
+  "recommended_mood": "day",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-21 07:00",
-      "hour": 7,
-      "temp_c": 25.5,
-      "humidity_pct": 94,
-      "rain_mm": 0.5,
-      "cloud_pct": 100,
-      "wind_kmh": 7.8,
-      "condition": "rain",
-      "desc_en": "Rain Showers",
-      "desc_id": "Hujan Lokal",
-      "us_aqi": 86,
-      "pm2_5": 14.9,
-      "wetness": 0.45,
-      "haze": 0.39
-    },
     {
       "time_wib": "2026-12-21 08:00",
       "hour": 8,
@@ -420,6 +404,22 @@
       "us_aqi": 79,
       "pm2_5": 18.0,
       "wetness": 0.42,
+      "haze": 0.36
+    },
+    {
+      "time_wib": "2026-12-22 07:00",
+      "hour": 7,
+      "temp_c": 25.3,
+      "humidity_pct": 92,
+      "rain_mm": 0.0,
+      "cloud_pct": 99,
+      "wind_kmh": 6.5,
+      "condition": "cloudy",
+      "desc_en": "Overcast",
+      "desc_id": "Mendung",
+      "us_aqi": 80,
+      "pm2_5": 23.5,
+      "wetness": 0.12,
       "haze": 0.36
     }
   ]
