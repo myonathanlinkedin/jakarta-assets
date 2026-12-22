@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-22T21:00:48Z",
-  "updated_wib": "2026-12-23 04:00 WIB",
-  "wib_hour": 4.0,
+  "updated_utc": "2026-12-22T22:00:51Z",
+  "updated_wib": "2026-12-23 05:00 WIB",
+  "wib_hour": 5.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -14,20 +14,20 @@
     "temp_c": 25.6,
     "humidity_pct": 87.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 98.0,
-    "wind_kmh": 9.9,
+    "cloud_cover_pct": 93.0,
+    "wind_kmh": 9.5,
     "condition": "cloudy",
     "desc_en": "Overcast",
     "desc_id": "Mendung",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 16.0,
-    "pm10": 16.5,
-    "us_aqi": 69,
+    "pm2_5": 14.5,
+    "pm10": 15.0,
+    "us_aqi": 66,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.314
+    "haze_factor": 0.3
   },
   "traffic": {
     "period_en": "Late Night Free-Flow",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "night",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-22 05:00",
-      "hour": 5,
-      "temp_c": 25.3,
-      "humidity_pct": 93,
-      "rain_mm": 0.4,
-      "cloud_pct": 100,
-      "wind_kmh": 6.7,
-      "condition": "rain",
-      "desc_en": "Light Drizzle",
-      "desc_id": "Gerimis Ringan",
-      "us_aqi": 79,
-      "pm2_5": 15.3,
-      "wetness": 0.43,
-      "haze": 0.36
-    },
     {
       "time_wib": "2026-12-22 06:00",
       "hour": 6,
@@ -274,7 +258,7 @@
       "desc_en": "Mainly Clear",
       "desc_id": "Cerah Berawan",
       "us_aqi": 75,
-      "pm2_5": 19.3,
+      "pm2_5": 20.1,
       "wetness": 0.12,
       "haze": 0.34
     },
@@ -290,7 +274,7 @@
       "desc_en": "Mainly Clear",
       "desc_id": "Cerah Berawan",
       "us_aqi": 73,
-      "pm2_5": 19.0,
+      "pm2_5": 18.1,
       "wetness": 0.12,
       "haze": 0.33
     },
@@ -306,7 +290,7 @@
       "desc_en": "Partly Cloudy",
       "desc_id": "Berawan",
       "us_aqi": 72,
-      "pm2_5": 19.7,
+      "pm2_5": 17.1,
       "wetness": 0.12,
       "haze": 0.33
     },
@@ -321,10 +305,10 @@
       "condition": "cloudy",
       "desc_en": "Partly Cloudy",
       "desc_id": "Berawan",
-      "us_aqi": 72,
-      "pm2_5": 20.3,
+      "us_aqi": 71,
+      "pm2_5": 16.4,
       "wetness": 0.12,
-      "haze": 0.33
+      "haze": 0.32
     },
     {
       "time_wib": "2026-12-22 23:00",
@@ -337,8 +321,8 @@
       "condition": "cloudy",
       "desc_en": "Partly Cloudy",
       "desc_id": "Berawan",
-      "us_aqi": 71,
-      "pm2_5": 20.3,
+      "us_aqi": 70,
+      "pm2_5": 16.0,
       "wetness": 0.12,
       "haze": 0.32
     },
@@ -353,10 +337,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 70,
-      "pm2_5": 19.4,
+      "us_aqi": 69,
+      "pm2_5": 14.6,
       "wetness": 0.12,
-      "haze": 0.32
+      "haze": 0.31
     },
     {
       "time_wib": "2026-12-23 01:00",
@@ -369,8 +353,8 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 69,
-      "pm2_5": 17.6,
+      "us_aqi": 68,
+      "pm2_5": 13.3,
       "wetness": 0.12,
       "haze": 0.31
     },
@@ -385,10 +369,10 @@
       "condition": "rain",
       "desc_en": "Light Drizzle",
       "desc_id": "Gerimis Ringan",
-      "us_aqi": 69,
-      "pm2_5": 16.0,
+      "us_aqi": 67,
+      "pm2_5": 12.3,
       "wetness": 0.37,
-      "haze": 0.31
+      "haze": 0.3
     },
     {
       "time_wib": "2026-12-23 03:00",
@@ -401,10 +385,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 69,
-      "pm2_5": 15.7,
+      "us_aqi": 67,
+      "pm2_5": 12.8,
       "wetness": 0.12,
-      "haze": 0.31
+      "haze": 0.3
     },
     {
       "time_wib": "2026-12-23 04:00",
@@ -417,10 +401,26 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 69,
-      "pm2_5": 16.0,
+      "us_aqi": 66,
+      "pm2_5": 13.6,
       "wetness": 0.12,
-      "haze": 0.31
+      "haze": 0.3
+    },
+    {
+      "time_wib": "2026-12-23 05:00",
+      "hour": 5,
+      "temp_c": 25.6,
+      "humidity_pct": 87,
+      "rain_mm": 0.0,
+      "cloud_pct": 93,
+      "wind_kmh": 9.5,
+      "condition": "cloudy",
+      "desc_en": "Overcast",
+      "desc_id": "Mendung",
+      "us_aqi": 66,
+      "pm2_5": 14.5,
+      "wetness": 0.12,
+      "haze": 0.3
     }
   ]
 }
