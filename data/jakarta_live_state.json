@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-22T10:00:56Z",
-  "updated_wib": "2026-12-22 17:00 WIB",
-  "wib_hour": 17.0,
+  "updated_utc": "2026-12-22T11:00:51Z",
+  "updated_wib": "2026-12-22 18:00 WIB",
+  "wib_hour": 18.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 29.2,
-    "humidity_pct": 74.0,
+    "temp_c": 27.9,
+    "humidity_pct": 78.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 96.0,
-    "wind_kmh": 15.5,
+    "cloud_cover_pct": 100.0,
+    "wind_kmh": 14.7,
     "condition": "cloudy",
     "desc_en": "Overcast",
     "desc_id": "Mendung",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 21.9,
-    "pm10": 22.5,
-    "us_aqi": 78,
+    "pm2_5": 19.6,
+    "pm10": 20.5,
+    "us_aqi": 77,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.355
+    "haze_factor": 0.35
   },
   "traffic": {
     "period_en": "Evening Peak Congestion",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "golden",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-21 18:00",
-      "hour": 18,
-      "temp_c": 27.7,
-      "humidity_pct": 84,
-      "rain_mm": 0.0,
-      "cloud_pct": 99,
-      "wind_kmh": 9.4,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 79,
-      "pm2_5": 44.5,
-      "wetness": 0.12,
-      "haze": 0.36
-    },
     {
       "time_wib": "2026-12-21 19:00",
       "hour": 19,
@@ -419,6 +403,22 @@
       "desc_id": "Mendung",
       "us_aqi": 78,
       "pm2_5": 21.9,
+      "wetness": 0.12,
+      "haze": 0.35
+    },
+    {
+      "time_wib": "2026-12-22 18:00",
+      "hour": 18,
+      "temp_c": 27.9,
+      "humidity_pct": 78,
+      "rain_mm": 0.0,
+      "cloud_pct": 100,
+      "wind_kmh": 14.7,
+      "condition": "cloudy",
+      "desc_en": "Overcast",
+      "desc_id": "Mendung",
+      "us_aqi": 77,
+      "pm2_5": 19.6,
       "wetness": 0.12,
       "haze": 0.35
     }
