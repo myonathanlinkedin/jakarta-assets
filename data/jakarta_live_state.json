@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-22T16:00:55Z",
-  "updated_wib": "2026-12-22 23:00 WIB",
-  "wib_hour": 23.0,
+  "updated_utc": "2026-12-22T17:00:49Z",
+  "updated_wib": "2026-12-23 00:00 WIB",
+  "wib_hour": 0.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 26.1,
-    "humidity_pct": 85.0,
+    "temp_c": 25.8,
+    "humidity_pct": 86.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 69.0,
-    "wind_kmh": 9.0,
+    "cloud_cover_pct": 83.0,
+    "wind_kmh": 8.7,
     "condition": "cloudy",
-    "desc_en": "Partly Cloudy",
-    "desc_id": "Berawan",
+    "desc_en": "Overcast",
+    "desc_id": "Mendung",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 20.3,
-    "pm10": 20.7,
-    "us_aqi": 71,
+    "pm2_5": 19.4,
+    "pm10": 19.8,
+    "us_aqi": 70,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.323
+    "haze_factor": 0.318
   },
   "traffic": {
     "period_en": "Late Night Free-Flow",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "night",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-22 00:00",
-      "hour": 0,
-      "temp_c": 25.7,
-      "humidity_pct": 90,
-      "rain_mm": 0.0,
-      "cloud_pct": 99,
-      "wind_kmh": 8.2,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 78,
-      "pm2_5": 27.2,
-      "wetness": 0.12,
-      "haze": 0.35
-    },
     {
       "time_wib": "2026-12-22 01:00",
       "hour": 1,
@@ -419,6 +403,22 @@
       "desc_id": "Berawan",
       "us_aqi": 71,
       "pm2_5": 20.3,
+      "wetness": 0.12,
+      "haze": 0.32
+    },
+    {
+      "time_wib": "2026-12-23 00:00",
+      "hour": 0,
+      "temp_c": 25.8,
+      "humidity_pct": 86,
+      "rain_mm": 0.0,
+      "cloud_pct": 83,
+      "wind_kmh": 8.7,
+      "condition": "cloudy",
+      "desc_en": "Overcast",
+      "desc_id": "Mendung",
+      "us_aqi": 70,
+      "pm2_5": 19.4,
       "wetness": 0.12,
       "haze": 0.32
     }
