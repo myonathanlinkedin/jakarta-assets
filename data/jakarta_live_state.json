@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-22T13:37:10Z",
-  "updated_wib": "2026-12-22 20:37 WIB",
-  "wib_hour": 20.62,
+  "updated_utc": "2026-12-22T14:00:54Z",
+  "updated_wib": "2026-12-22 21:00 WIB",
+  "wib_hour": 21.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -12,22 +12,22 @@
   ],
   "weather": {
     "temp_c": 26.8,
-    "humidity_pct": 81.0,
+    "humidity_pct": 80.0,
     "rain_mm": 0.0,
-    "cloud_cover_pct": 85.0,
-    "wind_kmh": 11.9,
+    "cloud_cover_pct": 80.0,
+    "wind_kmh": 12.1,
     "condition": "cloudy",
     "desc_en": "Overcast",
     "desc_id": "Mendung",
     "wetness": 0.18
   },
   "air_quality": {
-    "pm2_5": 19.0,
-    "pm10": 19.6,
-    "us_aqi": 73,
+    "pm2_5": 19.7,
+    "pm10": 20.1,
+    "us_aqi": 72,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.332
+    "haze_factor": 0.327
   },
   "traffic": {
     "period_en": "Late Night Free-Flow",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "night",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-21 21:00",
-      "hour": 21,
-      "temp_c": 26.4,
-      "humidity_pct": 90,
-      "rain_mm": 0.0,
-      "cloud_pct": 100,
-      "wind_kmh": 8.5,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 78,
-      "pm2_5": 30.3,
-      "wetness": 0.12,
-      "haze": 0.35
-    },
     {
       "time_wib": "2026-12-21 22:00",
       "hour": 22,
@@ -419,6 +403,22 @@
       "desc_id": "Mendung",
       "us_aqi": 73,
       "pm2_5": 19.0,
+      "wetness": 0.12,
+      "haze": 0.33
+    },
+    {
+      "time_wib": "2026-12-22 21:00",
+      "hour": 21,
+      "temp_c": 26.8,
+      "humidity_pct": 80,
+      "rain_mm": 0.0,
+      "cloud_pct": 80,
+      "wind_kmh": 12.1,
+      "condition": "cloudy",
+      "desc_en": "Overcast",
+      "desc_id": "Mendung",
+      "us_aqi": 72,
+      "pm2_5": 19.7,
       "wetness": 0.12,
       "haze": 0.33
     }
