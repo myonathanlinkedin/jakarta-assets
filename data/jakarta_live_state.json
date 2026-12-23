@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-23T06:00:48Z",
-  "updated_wib": "2026-12-23 13:00 WIB",
-  "wib_hour": 13.0,
+  "updated_utc": "2026-12-23T07:00:54Z",
+  "updated_wib": "2026-12-23 14:00 WIB",
+  "wib_hour": 14.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,19 +11,19 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 28.0,
-    "humidity_pct": 83.0,
-    "rain_mm": 0.03,
-    "cloud_cover_pct": 98.0,
-    "wind_kmh": 12.5,
+    "temp_c": 26.8,
+    "humidity_pct": 92.0,
+    "rain_mm": 0.43,
+    "cloud_cover_pct": 100.0,
+    "wind_kmh": 8.6,
     "condition": "storm",
-    "desc_en": "Thunderstorm",
-    "desc_id": "Badai Petir",
-    "wetness": 0.435
+    "desc_en": "Heavy Showers",
+    "desc_id": "Hujan Deras",
+    "wetness": 0.499
   },
   "air_quality": {
-    "pm2_5": 13.4,
-    "pm10": 14.3,
+    "pm2_5": 12.9,
+    "pm10": 13.8,
     "us_aqi": 64,
     "category_en": "Moderate",
     "category_id": "Sedang",
@@ -33,27 +33,11 @@
     "period_en": "Midday Business Flow",
     "period_id": "Arus Kerja Siang",
     "density": 0.72,
-    "speed_multiplier": 0.8,
+    "speed_multiplier": 0.672,
     "is_cfd": false
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-22 14:00",
-      "hour": 14,
-      "temp_c": 29.7,
-      "humidity_pct": 77,
-      "rain_mm": 0.1,
-      "cloud_pct": 96,
-      "wind_kmh": 15.2,
-      "condition": "rain",
-      "desc_en": "Light Drizzle",
-      "desc_id": "Gerimis Ringan",
-      "us_aqi": 79,
-      "pm2_5": 16.9,
-      "wetness": 0.39,
-      "haze": 0.36
-    },
     {
       "time_wib": "2026-12-22 15:00",
       "hour": 15,
@@ -420,6 +404,22 @@
       "us_aqi": 64,
       "pm2_5": 13.4,
       "wetness": 0.39,
+      "haze": 0.29
+    },
+    {
+      "time_wib": "2026-12-23 14:00",
+      "hour": 14,
+      "temp_c": 26.8,
+      "humidity_pct": 92,
+      "rain_mm": 1.7,
+      "cloud_pct": 100,
+      "wind_kmh": 8.6,
+      "condition": "storm",
+      "desc_en": "Heavy Showers",
+      "desc_id": "Hujan Deras",
+      "us_aqi": 64,
+      "pm2_5": 12.9,
+      "wetness": 0.64,
       "haze": 0.29
     }
   ]
