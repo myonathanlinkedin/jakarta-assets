@@ -1,59 +1,42 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-23T07:00:54Z",
-  "updated_wib": "2026-12-23 14:00 WIB",
-  "wib_hour": 14.0,
+  "updated_utc": "2026-12-23T08:00:57Z",
+  "updated_wib": "2026-12-23 15:00 WIB",
+  "wib_hour": 15.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
-    "BMKG",
-    "Open-Meteo AQI"
+    "BMKG"
   ],
   "weather": {
-    "temp_c": 26.8,
-    "humidity_pct": 92.0,
-    "rain_mm": 0.43,
-    "cloud_cover_pct": 100.0,
-    "wind_kmh": 8.6,
-    "condition": "storm",
-    "desc_en": "Heavy Showers",
-    "desc_id": "Hujan Deras",
-    "wetness": 0.499
+    "temp_c": 27.8,
+    "humidity_pct": 87.0,
+    "rain_mm": 0.18,
+    "cloud_cover_pct": 99.0,
+    "wind_kmh": 9.9,
+    "condition": "rain",
+    "desc_en": "Rain Showers",
+    "desc_id": "Hujan Lokal",
+    "wetness": 0.459
   },
   "air_quality": {
-    "pm2_5": 12.9,
-    "pm10": 13.8,
-    "us_aqi": 64,
-    "category_en": "Moderate",
-    "category_id": "Sedang",
-    "haze_factor": 0.291
+    "pm2_5": 42.0,
+    "pm10": 54.0,
+    "us_aqi": 105,
+    "category_en": "Unhealthy (Sensitive)",
+    "category_id": "Tidak Sehat (Sensitif)",
+    "haze_factor": 0.477
   },
   "traffic": {
     "period_en": "Midday Business Flow",
     "period_id": "Arus Kerja Siang",
     "density": 0.72,
-    "speed_multiplier": 0.672,
+    "speed_multiplier": 0.8,
     "is_cfd": false
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-22 15:00",
-      "hour": 15,
-      "temp_c": 29.6,
-      "humidity_pct": 72,
-      "rain_mm": 0.1,
-      "cloud_pct": 88,
-      "wind_kmh": 16.4,
-      "condition": "rain",
-      "desc_en": "Light Drizzle",
-      "desc_id": "Gerimis Ringan",
-      "us_aqi": 79,
-      "pm2_5": 17.5,
-      "wetness": 0.39,
-      "haze": 0.36
-    },
     {
       "time_wib": "2026-12-22 16:00",
       "hour": 16,
@@ -65,10 +48,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 78,
-      "pm2_5": 20.2,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.12,
-      "haze": 0.35
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-22 17:00",
@@ -81,10 +64,10 @@
       "condition": "clear",
       "desc_en": "Mainly Clear",
       "desc_id": "Cerah Berawan",
-      "us_aqi": 78,
-      "pm2_5": 21.9,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.12,
-      "haze": 0.35
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-22 18:00",
@@ -97,10 +80,10 @@
       "condition": "clear",
       "desc_en": "Mainly Clear",
       "desc_id": "Cerah Berawan",
-      "us_aqi": 77,
-      "pm2_5": 19.6,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.12,
-      "haze": 0.35
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-22 19:00",
@@ -113,10 +96,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 75,
-      "pm2_5": 20.1,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.12,
-      "haze": 0.34
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-22 20:00",
@@ -129,10 +112,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 73,
-      "pm2_5": 18.1,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.12,
-      "haze": 0.33
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-22 21:00",
@@ -145,10 +128,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 72,
-      "pm2_5": 17.1,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.12,
-      "haze": 0.33
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-22 22:00",
@@ -161,10 +144,10 @@
       "condition": "cloudy",
       "desc_en": "Overcast",
       "desc_id": "Mendung",
-      "us_aqi": 71,
-      "pm2_5": 16.4,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.12,
-      "haze": 0.32
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-22 23:00",
@@ -177,10 +160,10 @@
       "condition": "rain",
       "desc_en": "Light Drizzle",
       "desc_id": "Gerimis Ringan",
-      "us_aqi": 70,
-      "pm2_5": 16.0,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.39,
-      "haze": 0.32
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 00:00",
@@ -193,10 +176,10 @@
       "condition": "rain",
       "desc_en": "Moderate Drizzle",
       "desc_id": "Gerimis",
-      "us_aqi": 69,
-      "pm2_5": 14.6,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.43,
-      "haze": 0.31
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 01:00",
@@ -209,10 +192,10 @@
       "condition": "rain",
       "desc_en": "Moderate Drizzle",
       "desc_id": "Gerimis",
-      "us_aqi": 68,
-      "pm2_5": 13.3,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.43,
-      "haze": 0.31
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 02:00",
@@ -225,10 +208,10 @@
       "condition": "clear",
       "desc_en": "Mainly Clear",
       "desc_id": "Cerah Berawan",
-      "us_aqi": 67,
-      "pm2_5": 12.3,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.12,
-      "haze": 0.3
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 03:00",
@@ -241,10 +224,10 @@
       "condition": "clear",
       "desc_en": "Mainly Clear",
       "desc_id": "Cerah Berawan",
-      "us_aqi": 67,
-      "pm2_5": 12.8,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.12,
-      "haze": 0.3
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 04:00",
@@ -257,10 +240,10 @@
       "condition": "clear",
       "desc_en": "Mainly Clear",
       "desc_id": "Cerah Berawan",
-      "us_aqi": 66,
-      "pm2_5": 13.6,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.12,
-      "haze": 0.3
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 05:00",
@@ -273,10 +256,10 @@
       "condition": "rain",
       "desc_en": "Light Drizzle",
       "desc_id": "Gerimis Ringan",
-      "us_aqi": 66,
-      "pm2_5": 14.5,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.39,
-      "haze": 0.3
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 06:00",
@@ -289,138 +272,154 @@
       "condition": "rain",
       "desc_en": "Light Drizzle",
       "desc_id": "Gerimis Ringan",
-      "us_aqi": 66,
-      "pm2_5": 17.9,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.43,
-      "haze": 0.3
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 07:00",
       "hour": 7,
-      "temp_c": 25.7,
-      "humidity_pct": 88,
+      "temp_c": 26.7,
+      "humidity_pct": 89,
       "rain_mm": 0.1,
-      "cloud_pct": 82,
-      "wind_kmh": 8.4,
+      "cloud_pct": 98,
+      "wind_kmh": 7.6,
       "condition": "rain",
       "desc_en": "Light Drizzle",
       "desc_id": "Gerimis Ringan",
-      "us_aqi": 66,
-      "pm2_5": 18.3,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.39,
-      "haze": 0.3
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 08:00",
       "hour": 8,
-      "temp_c": 26.1,
-      "humidity_pct": 88,
-      "rain_mm": 0.3,
-      "cloud_pct": 77,
-      "wind_kmh": 8.6,
+      "temp_c": 27.5,
+      "humidity_pct": 86,
+      "rain_mm": 0.1,
+      "cloud_pct": 83,
+      "wind_kmh": 9.7,
       "condition": "rain",
-      "desc_en": "Moderate Drizzle",
-      "desc_id": "Gerimis",
-      "us_aqi": 66,
-      "pm2_5": 18.5,
-      "wetness": 0.42,
-      "haze": 0.3
+      "desc_en": "Light Drizzle",
+      "desc_id": "Gerimis Ringan",
+      "us_aqi": 105,
+      "pm2_5": 42.0,
+      "wetness": 0.39,
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 09:00",
       "hour": 9,
-      "temp_c": 27.5,
-      "humidity_pct": 82,
+      "temp_c": 28.1,
+      "humidity_pct": 84,
       "rain_mm": 0.3,
-      "cloud_pct": 91,
-      "wind_kmh": 11.2,
+      "cloud_pct": 79,
+      "wind_kmh": 10.1,
       "condition": "rain",
       "desc_en": "Light Drizzle",
       "desc_id": "Gerimis Ringan",
-      "us_aqi": 65,
-      "pm2_5": 16.1,
+      "us_aqi": 105,
+      "pm2_5": 42.0,
       "wetness": 0.42,
-      "haze": 0.3
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 10:00",
       "hour": 10,
-      "temp_c": 27.7,
-      "humidity_pct": 82,
-      "rain_mm": 0.4,
-      "cloud_pct": 97,
-      "wind_kmh": 10.7,
+      "temp_c": 30.1,
+      "humidity_pct": 76,
+      "rain_mm": 0.2,
+      "cloud_pct": 41,
+      "wind_kmh": 10.2,
       "condition": "rain",
-      "desc_en": "Moderate Drizzle",
-      "desc_id": "Gerimis",
-      "us_aqi": 65,
-      "pm2_5": 14.2,
-      "wetness": 0.43,
-      "haze": 0.3
+      "desc_en": "Light Drizzle",
+      "desc_id": "Gerimis Ringan",
+      "us_aqi": 105,
+      "pm2_5": 42.0,
+      "wetness": 0.4,
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 11:00",
       "hour": 11,
-      "temp_c": 28.1,
-      "humidity_pct": 82,
-      "rain_mm": 0.4,
-      "cloud_pct": 98,
-      "wind_kmh": 8.4,
+      "temp_c": 30.7,
+      "humidity_pct": 73,
+      "rain_mm": 0.0,
+      "cloud_pct": 85,
+      "wind_kmh": 12.8,
       "condition": "rain",
-      "desc_en": "Moderate Drizzle",
-      "desc_id": "Gerimis",
-      "us_aqi": 64,
-      "pm2_5": 13.2,
-      "wetness": 0.43,
-      "haze": 0.29
+      "desc_en": "Light Drizzle",
+      "desc_id": "Gerimis Ringan",
+      "us_aqi": 105,
+      "pm2_5": 42.0,
+      "wetness": 0.37,
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 12:00",
       "hour": 12,
-      "temp_c": 29.5,
-      "humidity_pct": 77,
-      "rain_mm": 0.2,
+      "temp_c": 30.4,
+      "humidity_pct": 74,
+      "rain_mm": 0.0,
       "cloud_pct": 99,
-      "wind_kmh": 10.4,
-      "condition": "rain",
-      "desc_en": "Light Drizzle",
-      "desc_id": "Gerimis Ringan",
-      "us_aqi": 64,
-      "pm2_5": 13.7,
-      "wetness": 0.4,
-      "haze": 0.29
+      "wind_kmh": 8.2,
+      "condition": "storm",
+      "desc_en": "Thunderstorm",
+      "desc_id": "Badai Petir",
+      "us_aqi": 105,
+      "pm2_5": 42.0,
+      "wetness": 0.37,
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 13:00",
       "hour": 13,
       "temp_c": 28.0,
-      "humidity_pct": 83,
-      "rain_mm": 0.1,
+      "humidity_pct": 82,
+      "rain_mm": 0.4,
       "cloud_pct": 98,
-      "wind_kmh": 12.5,
+      "wind_kmh": 13.2,
       "condition": "storm",
       "desc_en": "Thunderstorm",
       "desc_id": "Badai Petir",
-      "us_aqi": 64,
-      "pm2_5": 13.4,
-      "wetness": 0.39,
-      "haze": 0.29
+      "us_aqi": 105,
+      "pm2_5": 42.0,
+      "wetness": 0.43,
+      "haze": 0.48
     },
     {
       "time_wib": "2026-12-23 14:00",
       "hour": 14,
-      "temp_c": 26.8,
-      "humidity_pct": 92,
-      "rain_mm": 1.7,
-      "cloud_pct": 100,
-      "wind_kmh": 8.6,
-      "condition": "storm",
-      "desc_en": "Heavy Showers",
-      "desc_id": "Hujan Deras",
-      "us_aqi": 64,
-      "pm2_5": 12.9,
-      "wetness": 0.64,
-      "haze": 0.29
+      "temp_c": 27.5,
+      "humidity_pct": 90,
+      "rain_mm": 1.1,
+      "cloud_pct": 99,
+      "wind_kmh": 5.1,
+      "condition": "rain",
+      "desc_en": "Rain Showers",
+      "desc_id": "Hujan Lokal",
+      "us_aqi": 105,
+      "pm2_5": 42.0,
+      "wetness": 0.55,
+      "haze": 0.48
+    },
+    {
+      "time_wib": "2026-12-23 15:00",
+      "hour": 15,
+      "temp_c": 27.8,
+      "humidity_pct": 87,
+      "rain_mm": 0.7,
+      "cloud_pct": 99,
+      "wind_kmh": 9.9,
+      "condition": "rain",
+      "desc_en": "Rain Showers",
+      "desc_id": "Hujan Lokal",
+      "us_aqi": 105,
+      "pm2_5": 42.0,
+      "wetness": 0.48,
+      "haze": 0.48
     }
   ]
 }
