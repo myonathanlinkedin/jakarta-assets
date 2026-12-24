@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-24T22:00:48Z",
-  "updated_wib": "2026-12-25 05:00 WIB",
-  "wib_hour": 5.0,
+  "updated_utc": "2026-12-24T23:00:45Z",
+  "updated_wib": "2026-12-25 06:00 WIB",
+  "wib_hour": 6.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,19 +11,19 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 26.0,
-    "humidity_pct": 88.0,
-    "rain_mm": 0.03,
+    "temp_c": 24.5,
+    "humidity_pct": 96.0,
+    "rain_mm": 0.18,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 8.3,
+    "wind_kmh": 10.6,
     "condition": "rain",
-    "desc_en": "Light Drizzle",
-    "desc_id": "Gerimis Ringan",
-    "wetness": 0.435
+    "desc_en": "Rain Showers",
+    "desc_id": "Hujan Lokal",
+    "wetness": 0.459
   },
   "air_quality": {
-    "pm2_5": 30.4,
-    "pm10": 31.2,
+    "pm2_5": 32.1,
+    "pm10": 32.9,
     "us_aqi": 88,
     "category_en": "Moderate",
     "category_id": "Sedang",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-24 06:00",
-      "hour": 6,
-      "temp_c": 25.3,
-      "humidity_pct": 90,
-      "rain_mm": 0.0,
-      "cloud_pct": 91,
-      "wind_kmh": 4.4,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 78,
-      "pm2_5": 25.1,
-      "wetness": 0.12,
-      "haze": 0.35
-    },
     {
       "time_wib": "2026-12-24 07:00",
       "hour": 7,
@@ -420,6 +404,22 @@
       "us_aqi": 88,
       "pm2_5": 30.4,
       "wetness": 0.39,
+      "haze": 0.4
+    },
+    {
+      "time_wib": "2026-12-25 06:00",
+      "hour": 6,
+      "temp_c": 24.5,
+      "humidity_pct": 96,
+      "rain_mm": 0.7,
+      "cloud_pct": 100,
+      "wind_kmh": 10.6,
+      "condition": "rain",
+      "desc_en": "Rain Showers",
+      "desc_id": "Hujan Lokal",
+      "us_aqi": 88,
+      "pm2_5": 32.1,
+      "wetness": 0.48,
       "haze": 0.4
     }
   ]
