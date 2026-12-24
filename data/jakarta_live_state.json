@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-24T23:00:45Z",
-  "updated_wib": "2026-12-25 06:00 WIB",
-  "wib_hour": 6.0,
+  "updated_utc": "2026-12-24T23:56:36Z",
+  "updated_wib": "2026-12-25 06:56 WIB",
+  "wib_hour": 6.93,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -13,13 +13,13 @@
   "weather": {
     "temp_c": 24.5,
     "humidity_pct": 96.0,
-    "rain_mm": 0.18,
+    "rain_mm": 0.1,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 10.6,
-    "condition": "rain",
-    "desc_en": "Rain Showers",
-    "desc_id": "Hujan Lokal",
-    "wetness": 0.459
+    "wind_kmh": 7.3,
+    "condition": "storm",
+    "desc_en": "Heavy Showers",
+    "desc_id": "Hujan Deras",
+    "wetness": 0.446
   },
   "air_quality": {
     "pm2_5": 32.1,
@@ -30,10 +30,10 @@
     "haze_factor": 0.4
   },
   "traffic": {
-    "period_en": "Late Night Free-Flow",
-    "period_id": "Arus Lancar Malam",
-    "density": 0.34,
-    "speed_multiplier": 1.15,
+    "period_en": "Morning Rush Hour",
+    "period_id": "Jam Sibuk Pagi",
+    "density": 0.95,
+    "speed_multiplier": 0.58,
     "is_cfd": false
   },
   "recommended_mood": "rain",
