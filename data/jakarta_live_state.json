@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-24T10:00:52Z",
-  "updated_wib": "2026-12-24 17:00 WIB",
-  "wib_hour": 17.0,
+  "updated_utc": "2026-12-24T11:00:48Z",
+  "updated_wib": "2026-12-24 18:00 WIB",
+  "wib_hour": 18.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,49 +11,33 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 26.6,
-    "humidity_pct": 90.0,
-    "rain_mm": 0.33,
+    "temp_c": 26.0,
+    "humidity_pct": 93.0,
+    "rain_mm": 0.13,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 8.5,
+    "wind_kmh": 6.4,
     "condition": "rain",
-    "desc_en": "Rain Showers",
-    "desc_id": "Hujan Lokal",
-    "wetness": 0.483
+    "desc_en": "Moderate Drizzle",
+    "desc_id": "Gerimis",
+    "wetness": 0.451
   },
   "air_quality": {
-    "pm2_5": 22.9,
-    "pm10": 24.3,
-    "us_aqi": 82,
+    "pm2_5": 39.1,
+    "pm10": 40.2,
+    "us_aqi": 81,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.373
+    "haze_factor": 0.368
   },
   "traffic": {
     "period_en": "Evening Peak Congestion",
     "period_id": "Jam Sibuk Sore",
     "density": 1.0,
-    "speed_multiplier": 0.42,
+    "speed_multiplier": 0.5,
     "is_cfd": false
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-23 18:00",
-      "hour": 18,
-      "temp_c": 27.3,
-      "humidity_pct": 85,
-      "rain_mm": 0.0,
-      "cloud_pct": 100,
-      "wind_kmh": 9.3,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 62,
-      "pm2_5": 25.7,
-      "wetness": 0.12,
-      "haze": 0.28
-    },
     {
       "time_wib": "2026-12-23 19:00",
       "hour": 19,
@@ -420,6 +404,22 @@
       "us_aqi": 82,
       "pm2_5": 22.9,
       "wetness": 0.58,
+      "haze": 0.37
+    },
+    {
+      "time_wib": "2026-12-24 18:00",
+      "hour": 18,
+      "temp_c": 26.0,
+      "humidity_pct": 93,
+      "rain_mm": 0.5,
+      "cloud_pct": 100,
+      "wind_kmh": 6.4,
+      "condition": "rain",
+      "desc_en": "Moderate Drizzle",
+      "desc_id": "Gerimis",
+      "us_aqi": 81,
+      "pm2_5": 39.1,
+      "wetness": 0.45,
       "haze": 0.37
     }
   ]
