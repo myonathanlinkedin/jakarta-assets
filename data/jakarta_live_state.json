@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-24T05:10:02Z",
-  "updated_wib": "2026-12-24 12:10 WIB",
-  "wib_hour": 12.17,
+  "updated_utc": "2026-12-24T06:00:47Z",
+  "updated_wib": "2026-12-24 13:00 WIB",
+  "wib_hour": 13.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,18 +11,18 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 29.5,
-    "humidity_pct": 78.0,
-    "rain_mm": 0.03,
-    "cloud_cover_pct": 98.0,
-    "wind_kmh": 8.9,
+    "temp_c": 29.1,
+    "humidity_pct": 79.0,
+    "rain_mm": 0.1,
+    "cloud_cover_pct": 100.0,
+    "wind_kmh": 7.3,
     "condition": "rain",
-    "desc_en": "Moderate Drizzle",
-    "desc_id": "Gerimis",
-    "wetness": 0.435
+    "desc_en": "Dense Drizzle",
+    "desc_id": "Gerimis Lebat",
+    "wetness": 0.446
   },
   "air_quality": {
-    "pm2_5": 10.4,
+    "pm2_5": 10.2,
     "pm10": 11.1,
     "us_aqi": 81,
     "category_en": "Moderate",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-23 13:00",
-      "hour": 13,
-      "temp_c": 28.3,
-      "humidity_pct": 81,
-      "rain_mm": 0.4,
-      "cloud_pct": 95,
-      "wind_kmh": 11.1,
-      "condition": "storm",
-      "desc_en": "Thunderstorm",
-      "desc_id": "Badai Petir",
-      "us_aqi": 63,
-      "pm2_5": 11.6,
-      "wetness": 0.43,
-      "haze": 0.29
-    },
     {
       "time_wib": "2026-12-23 14:00",
       "hour": 14,
@@ -420,6 +404,22 @@
       "us_aqi": 81,
       "pm2_5": 10.4,
       "wetness": 0.39,
+      "haze": 0.37
+    },
+    {
+      "time_wib": "2026-12-24 13:00",
+      "hour": 13,
+      "temp_c": 29.1,
+      "humidity_pct": 79,
+      "rain_mm": 0.4,
+      "cloud_pct": 100,
+      "wind_kmh": 7.3,
+      "condition": "rain",
+      "desc_en": "Dense Drizzle",
+      "desc_id": "Gerimis Lebat",
+      "us_aqi": 81,
+      "pm2_5": 10.2,
+      "wetness": 0.43,
       "haze": 0.37
     }
   ]
