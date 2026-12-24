@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-24T17:00:48Z",
-  "updated_wib": "2026-12-25 00:00 WIB",
-  "wib_hour": 0.0,
+  "updated_utc": "2026-12-24T18:00:50Z",
+  "updated_wib": "2026-12-25 01:00 WIB",
+  "wib_hour": 1.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 25.4,
-    "humidity_pct": 90.0,
-    "rain_mm": 0.0,
+    "temp_c": 24.6,
+    "humidity_pct": 95.0,
+    "rain_mm": 0.02,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 8.7,
-    "condition": "rain",
-    "desc_en": "Light Drizzle",
-    "desc_id": "Gerimis Ringan",
-    "wetness": 0.43
+    "wind_kmh": 9.2,
+    "condition": "storm",
+    "desc_en": "Thunderstorm",
+    "desc_id": "Badai Petir",
+    "wetness": 0.433
   },
   "air_quality": {
-    "pm2_5": 25.3,
-    "pm10": 26.0,
-    "us_aqi": 81,
+    "pm2_5": 24.5,
+    "pm10": 25.1,
+    "us_aqi": 80,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.368
+    "haze_factor": 0.364
   },
   "traffic": {
     "period_en": "Late Night Free-Flow",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-24 01:00",
-      "hour": 1,
-      "temp_c": 26.6,
-      "humidity_pct": 84,
-      "rain_mm": 0.3,
-      "cloud_pct": 74,
-      "wind_kmh": 6.9,
-      "condition": "rain",
-      "desc_en": "Light Drizzle",
-      "desc_id": "Gerimis Ringan",
-      "us_aqi": 71,
-      "pm2_5": 36.4,
-      "wetness": 0.42,
-      "haze": 0.32
-    },
     {
       "time_wib": "2026-12-24 02:00",
       "hour": 2,
@@ -421,6 +405,22 @@
       "pm2_5": 25.3,
       "wetness": 0.37,
       "haze": 0.37
+    },
+    {
+      "time_wib": "2026-12-25 01:00",
+      "hour": 1,
+      "temp_c": 24.6,
+      "humidity_pct": 95,
+      "rain_mm": 0.1,
+      "cloud_pct": 100,
+      "wind_kmh": 9.2,
+      "condition": "storm",
+      "desc_en": "Thunderstorm",
+      "desc_id": "Badai Petir",
+      "us_aqi": 80,
+      "pm2_5": 24.5,
+      "wetness": 0.39,
+      "haze": 0.36
     }
   ]
 }
