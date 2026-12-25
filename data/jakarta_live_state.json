@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-25T09:00:52Z",
-  "updated_wib": "2026-12-25 16:00 WIB",
-  "wib_hour": 16.0,
+  "updated_utc": "2026-12-25T10:00:47Z",
+  "updated_wib": "2026-12-25 17:00 WIB",
+  "wib_hour": 17.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,49 +11,33 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 26.7,
-    "humidity_pct": 89.0,
-    "rain_mm": 0.02,
+    "temp_c": 25.8,
+    "humidity_pct": 93.0,
+    "rain_mm": 0.25,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 10.5,
+    "wind_kmh": 9.5,
     "condition": "storm",
     "desc_en": "Thunderstorm",
     "desc_id": "Badai Petir",
-    "wetness": 0.433
+    "wetness": 0.47
   },
   "air_quality": {
-    "pm2_5": 26.7,
-    "pm10": 26.7,
-    "us_aqi": 91,
+    "pm2_5": 30.2,
+    "pm10": 30.3,
+    "us_aqi": 92,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.414
+    "haze_factor": 0.418
   },
   "traffic": {
-    "period_en": "Midday Business Flow",
-    "period_id": "Arus Kerja Siang",
-    "density": 0.72,
-    "speed_multiplier": 0.8,
+    "period_en": "Evening Peak Congestion",
+    "period_id": "Jam Sibuk Sore",
+    "density": 1.0,
+    "speed_multiplier": 0.42,
     "is_cfd": false
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-24 17:00",
-      "hour": 17,
-      "temp_c": 27.6,
-      "humidity_pct": 88,
-      "rain_mm": 0.1,
-      "cloud_pct": 99,
-      "wind_kmh": 1.8,
-      "condition": "rain",
-      "desc_en": "Light Drizzle",
-      "desc_id": "Gerimis Ringan",
-      "us_aqi": 82,
-      "pm2_5": 22.9,
-      "wetness": 0.39,
-      "haze": 0.37
-    },
     {
       "time_wib": "2026-12-24 18:00",
       "hour": 18,
@@ -421,6 +405,22 @@
       "pm2_5": 26.7,
       "wetness": 0.39,
       "haze": 0.41
+    },
+    {
+      "time_wib": "2026-12-25 17:00",
+      "hour": 17,
+      "temp_c": 25.8,
+      "humidity_pct": 93,
+      "rain_mm": 1.0,
+      "cloud_pct": 100,
+      "wind_kmh": 9.5,
+      "condition": "storm",
+      "desc_en": "Thunderstorm",
+      "desc_id": "Badai Petir",
+      "us_aqi": 92,
+      "pm2_5": 30.2,
+      "wetness": 0.53,
+      "haze": 0.42
     }
   ]
 }
