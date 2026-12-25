@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-25T13:00:49Z",
-  "updated_wib": "2026-12-25 20:00 WIB",
-  "wib_hour": 20.0,
+  "updated_utc": "2026-12-25T13:12:10Z",
+  "updated_wib": "2026-12-25 20:12 WIB",
+  "wib_hour": 20.2,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
