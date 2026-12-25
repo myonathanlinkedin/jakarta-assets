@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-25T13:12:10Z",
-  "updated_wib": "2026-12-25 20:12 WIB",
-  "wib_hour": 20.2,
+  "updated_utc": "2026-12-25T14:00:47Z",
+  "updated_wib": "2026-12-25 21:00 WIB",
+  "wib_hour": 21.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,49 +11,33 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 26.6,
-    "humidity_pct": 87.0,
+    "temp_c": 26.3,
+    "humidity_pct": 88.0,
     "rain_mm": 0.03,
-    "cloud_cover_pct": 99.0,
-    "wind_kmh": 8.7,
+    "cloud_cover_pct": 98.0,
+    "wind_kmh": 7.3,
     "condition": "rain",
     "desc_en": "Light Drizzle",
     "desc_id": "Gerimis Ringan",
     "wetness": 0.435
   },
   "air_quality": {
-    "pm2_5": 32.5,
-    "pm10": 33.1,
-    "us_aqi": 87,
+    "pm2_5": 27.2,
+    "pm10": 27.8,
+    "us_aqi": 86,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.395
+    "haze_factor": 0.391
   },
   "traffic": {
-    "period_en": "Evening Peak Congestion",
-    "period_id": "Jam Sibuk Sore",
-    "density": 1.0,
-    "speed_multiplier": 0.5,
+    "period_en": "Late Night Free-Flow",
+    "period_id": "Arus Lancar Malam",
+    "density": 0.34,
+    "speed_multiplier": 1.15,
     "is_cfd": false
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-24 21:00",
-      "hour": 21,
-      "temp_c": 27.3,
-      "humidity_pct": 81,
-      "rain_mm": 0.0,
-      "cloud_pct": 100,
-      "wind_kmh": 8.6,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 85,
-      "pm2_5": 45.3,
-      "wetness": 0.12,
-      "haze": 0.39
-    },
     {
       "time_wib": "2026-12-24 22:00",
       "hour": 22,
@@ -421,6 +405,22 @@
       "pm2_5": 32.5,
       "wetness": 0.39,
       "haze": 0.4
+    },
+    {
+      "time_wib": "2026-12-25 21:00",
+      "hour": 21,
+      "temp_c": 26.3,
+      "humidity_pct": 88,
+      "rain_mm": 0.1,
+      "cloud_pct": 98,
+      "wind_kmh": 7.3,
+      "condition": "rain",
+      "desc_en": "Light Drizzle",
+      "desc_id": "Gerimis Ringan",
+      "us_aqi": 86,
+      "pm2_5": 27.2,
+      "wetness": 0.39,
+      "haze": 0.39
     }
   ]
 }
