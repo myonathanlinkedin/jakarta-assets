@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-25T22:00:46Z",
-  "updated_wib": "2026-12-26 05:00 WIB",
-  "wib_hour": 5.0,
+  "updated_utc": "2026-12-25T23:00:47Z",
+  "updated_wib": "2026-12-26 06:00 WIB",
+  "wib_hour": 6.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,23 +11,23 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 25.0,
-    "humidity_pct": 92.0,
-    "rain_mm": 0.03,
-    "cloud_cover_pct": 99.0,
-    "wind_kmh": 9.1,
+    "temp_c": 24.9,
+    "humidity_pct": 93.0,
+    "rain_mm": 0.05,
+    "cloud_cover_pct": 100.0,
+    "wind_kmh": 8.6,
     "condition": "rain",
     "desc_en": "Light Drizzle",
     "desc_id": "Gerimis Ringan",
-    "wetness": 0.435
+    "wetness": 0.438
   },
   "air_quality": {
-    "pm2_5": 7.7,
-    "pm10": 8.0,
-    "us_aqi": 68,
+    "pm2_5": 9.2,
+    "pm10": 9.5,
+    "us_aqi": 66,
     "category_en": "Moderate",
     "category_id": "Sedang",
-    "haze_factor": 0.309
+    "haze_factor": 0.3
   },
   "traffic": {
     "period_en": "Weekend Flow",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-25 06:00",
-      "hour": 6,
-      "temp_c": 25.9,
-      "humidity_pct": 88,
-      "rain_mm": 0.0,
-      "cloud_pct": 99,
-      "wind_kmh": 8.7,
-      "condition": "cloudy",
-      "desc_en": "Overcast",
-      "desc_id": "Mendung",
-      "us_aqi": 88,
-      "pm2_5": 32.1,
-      "wetness": 0.12,
-      "haze": 0.4
-    },
     {
       "time_wib": "2026-12-25 07:00",
       "hour": 7,
@@ -421,6 +405,22 @@
       "pm2_5": 7.7,
       "wetness": 0.39,
       "haze": 0.31
+    },
+    {
+      "time_wib": "2026-12-26 06:00",
+      "hour": 6,
+      "temp_c": 24.9,
+      "humidity_pct": 93,
+      "rain_mm": 0.2,
+      "cloud_pct": 100,
+      "wind_kmh": 8.6,
+      "condition": "rain",
+      "desc_en": "Light Drizzle",
+      "desc_id": "Gerimis Ringan",
+      "us_aqi": 66,
+      "pm2_5": 9.2,
+      "wetness": 0.4,
+      "haze": 0.3
     }
   ]
 }
