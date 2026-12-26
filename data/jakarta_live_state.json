@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-26T03:00:48Z",
-  "updated_wib": "2026-12-26 10:00 WIB",
-  "wib_hour": 10.0,
+  "updated_utc": "2026-12-26T04:00:48Z",
+  "updated_wib": "2026-12-26 11:00 WIB",
+  "wib_hour": 11.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,19 +11,19 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 27.7,
-    "humidity_pct": 83.0,
-    "rain_mm": 0.25,
+    "temp_c": 28.5,
+    "humidity_pct": 79.0,
+    "rain_mm": 0.13,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 11.5,
+    "wind_kmh": 12.8,
     "condition": "rain",
-    "desc_en": "Dense Drizzle",
-    "desc_id": "Gerimis Lebat",
-    "wetness": 0.47
+    "desc_en": "Moderate Drizzle",
+    "desc_id": "Gerimis",
+    "wetness": 0.451
   },
   "air_quality": {
     "pm2_5": 15.8,
-    "pm10": 16.4,
+    "pm10": 16.7,
     "us_aqi": 64,
     "category_en": "Moderate",
     "category_id": "Sedang",
@@ -33,27 +33,11 @@
     "period_en": "Weekend Flow",
     "period_id": "Lalu Lintas Akhir Pekan",
     "density": 0.55,
-    "speed_multiplier": 0.773,
+    "speed_multiplier": 0.92,
     "is_cfd": false
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-25 11:00",
-      "hour": 11,
-      "temp_c": 29.6,
-      "humidity_pct": 77,
-      "rain_mm": 0.1,
-      "cloud_pct": 100,
-      "wind_kmh": 8.2,
-      "condition": "rain",
-      "desc_en": "Light Drizzle",
-      "desc_id": "Gerimis Ringan",
-      "us_aqi": 89,
-      "pm2_5": 10.8,
-      "wetness": 0.39,
-      "haze": 0.4
-    },
     {
       "time_wib": "2026-12-25 12:00",
       "hour": 12,
@@ -420,6 +404,22 @@
       "us_aqi": 64,
       "pm2_5": 15.8,
       "wetness": 0.53,
+      "haze": 0.29
+    },
+    {
+      "time_wib": "2026-12-26 11:00",
+      "hour": 11,
+      "temp_c": 28.5,
+      "humidity_pct": 79,
+      "rain_mm": 0.5,
+      "cloud_pct": 100,
+      "wind_kmh": 12.8,
+      "condition": "rain",
+      "desc_en": "Moderate Drizzle",
+      "desc_id": "Gerimis",
+      "us_aqi": 64,
+      "pm2_5": 15.8,
+      "wetness": 0.45,
       "haze": 0.29
     }
   ]
