@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-26T06:00:46Z",
-  "updated_wib": "2026-12-26 13:00 WIB",
-  "wib_hour": 13.0,
+  "updated_utc": "2026-12-26T07:00:51Z",
+  "updated_wib": "2026-12-26 14:00 WIB",
+  "wib_hour": 14.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,19 +11,19 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 26.9,
-    "humidity_pct": 88.0,
-    "rain_mm": 0.3,
+    "temp_c": 24.7,
+    "humidity_pct": 97.0,
+    "rain_mm": 0.83,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 11.8,
-    "condition": "rain",
-    "desc_en": "Rain Showers",
-    "desc_id": "Hujan Lokal",
-    "wetness": 0.478
+    "wind_kmh": 10.7,
+    "condition": "storm",
+    "desc_en": "Heavy Showers",
+    "desc_id": "Hujan Deras",
+    "wetness": 0.563
   },
   "air_quality": {
-    "pm2_5": 11.9,
-    "pm10": 12.4,
+    "pm2_5": 10.1,
+    "pm10": 10.5,
     "us_aqi": 64,
     "category_en": "Moderate",
     "category_id": "Sedang",
@@ -38,22 +38,6 @@
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-25 14:00",
-      "hour": 14,
-      "temp_c": 27.1,
-      "humidity_pct": 90,
-      "rain_mm": 1.4,
-      "cloud_pct": 100,
-      "wind_kmh": 5.5,
-      "condition": "storm",
-      "desc_en": "Thunderstorm",
-      "desc_id": "Badai Petir",
-      "us_aqi": 88,
-      "pm2_5": 16.8,
-      "wetness": 0.59,
-      "haze": 0.4
-    },
     {
       "time_wib": "2026-12-25 15:00",
       "hour": 15,
@@ -420,6 +404,22 @@
       "us_aqi": 64,
       "pm2_5": 11.9,
       "wetness": 0.56,
+      "haze": 0.29
+    },
+    {
+      "time_wib": "2026-12-26 14:00",
+      "hour": 14,
+      "temp_c": 24.7,
+      "humidity_pct": 97,
+      "rain_mm": 3.3,
+      "cloud_pct": 100,
+      "wind_kmh": 10.7,
+      "condition": "storm",
+      "desc_en": "Heavy Showers",
+      "desc_id": "Hujan Deras",
+      "us_aqi": 64,
+      "pm2_5": 10.1,
+      "wetness": 0.9,
       "haze": 0.29
     }
   ]
