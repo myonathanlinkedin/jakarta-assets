@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-26T22:00:45Z",
-  "updated_wib": "2026-12-27 05:00 WIB",
-  "wib_hour": 5.0,
+  "updated_utc": "2026-12-26T23:00:51Z",
+  "updated_wib": "2026-12-27 06:00 WIB",
+  "wib_hour": 6.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,49 +11,33 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 25.3,
-    "humidity_pct": 87.0,
+    "temp_c": 25.4,
+    "humidity_pct": 86.0,
     "rain_mm": 0.03,
     "cloud_cover_pct": 91.0,
-    "wind_kmh": 9.4,
+    "wind_kmh": 9.2,
     "condition": "rain",
     "desc_en": "Light Drizzle",
     "desc_id": "Gerimis Ringan",
     "wetness": 0.435
   },
   "air_quality": {
-    "pm2_5": 11.4,
-    "pm10": 11.7,
+    "pm2_5": 12.3,
+    "pm10": 12.6,
     "us_aqi": 66,
     "category_en": "Moderate",
     "category_id": "Sedang",
     "haze_factor": 0.3
   },
   "traffic": {
-    "period_en": "Weekend Flow",
-    "period_id": "Lalu Lintas Akhir Pekan",
-    "density": 0.28,
-    "speed_multiplier": 0.92,
-    "is_cfd": false
+    "period_en": "Sunday Car Free Day (CFD)",
+    "period_id": "Hari Bebas Kendaraan (CFD Minggu)",
+    "density": 0.25,
+    "speed_multiplier": 0.72,
+    "is_cfd": true
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-26 06:00",
-      "hour": 6,
-      "temp_c": 25.3,
-      "humidity_pct": 89,
-      "rain_mm": 0.2,
-      "cloud_pct": 100,
-      "wind_kmh": 11.7,
-      "condition": "rain",
-      "desc_en": "Light Drizzle",
-      "desc_id": "Gerimis Ringan",
-      "us_aqi": 66,
-      "pm2_5": 9.2,
-      "wetness": 0.4,
-      "haze": 0.3
-    },
     {
       "time_wib": "2026-12-26 07:00",
       "hour": 7,
@@ -419,6 +403,22 @@
       "desc_id": "Gerimis Ringan",
       "us_aqi": 66,
       "pm2_5": 11.4,
+      "wetness": 0.39,
+      "haze": 0.3
+    },
+    {
+      "time_wib": "2026-12-27 06:00",
+      "hour": 6,
+      "temp_c": 25.4,
+      "humidity_pct": 86,
+      "rain_mm": 0.1,
+      "cloud_pct": 91,
+      "wind_kmh": 9.2,
+      "condition": "rain",
+      "desc_en": "Light Drizzle",
+      "desc_id": "Gerimis Ringan",
+      "us_aqi": 66,
+      "pm2_5": 12.3,
       "wetness": 0.39,
       "haze": 0.3
     }
