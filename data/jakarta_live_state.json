@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "city": "Jakarta (Golden Spine Corridor)",
-  "updated_utc": "2026-12-26T02:00:54Z",
-  "updated_wib": "2026-12-26 09:00 WIB",
-  "wib_hour": 9.0,
+  "updated_utc": "2026-12-26T03:00:48Z",
+  "updated_wib": "2026-12-26 10:00 WIB",
+  "wib_hour": 10.0,
   "stale_fallback": false,
   "sources": [
     "Open-Meteo",
@@ -11,19 +11,19 @@
     "Open-Meteo AQI"
   ],
   "weather": {
-    "temp_c": 27.3,
-    "humidity_pct": 84.0,
-    "rain_mm": 0.1,
+    "temp_c": 27.7,
+    "humidity_pct": 83.0,
+    "rain_mm": 0.25,
     "cloud_cover_pct": 100.0,
-    "wind_kmh": 12.6,
+    "wind_kmh": 11.5,
     "condition": "rain",
-    "desc_en": "Light Drizzle",
-    "desc_id": "Gerimis Ringan",
-    "wetness": 0.446
+    "desc_en": "Dense Drizzle",
+    "desc_id": "Gerimis Lebat",
+    "wetness": 0.47
   },
   "air_quality": {
-    "pm2_5": 19.0,
-    "pm10": 19.3,
+    "pm2_5": 15.8,
+    "pm10": 16.4,
     "us_aqi": 64,
     "category_en": "Moderate",
     "category_id": "Sedang",
@@ -32,28 +32,12 @@
   "traffic": {
     "period_en": "Weekend Flow",
     "period_id": "Lalu Lintas Akhir Pekan",
-    "density": 0.28,
-    "speed_multiplier": 0.92,
+    "density": 0.55,
+    "speed_multiplier": 0.773,
     "is_cfd": false
   },
   "recommended_mood": "rain",
   "hourly_timeline": [
-    {
-      "time_wib": "2026-12-25 10:00",
-      "hour": 10,
-      "temp_c": 29.5,
-      "humidity_pct": 74,
-      "rain_mm": 0.0,
-      "cloud_pct": 97,
-      "wind_kmh": 9.6,
-      "condition": "rain",
-      "desc_en": "Moderate Drizzle",
-      "desc_id": "Gerimis",
-      "us_aqi": 89,
-      "pm2_5": 15.2,
-      "wetness": 0.37,
-      "haze": 0.4
-    },
     {
       "time_wib": "2026-12-25 11:00",
       "hour": 11,
@@ -420,6 +404,22 @@
       "us_aqi": 64,
       "pm2_5": 19.0,
       "wetness": 0.43,
+      "haze": 0.29
+    },
+    {
+      "time_wib": "2026-12-26 10:00",
+      "hour": 10,
+      "temp_c": 27.7,
+      "humidity_pct": 83,
+      "rain_mm": 1.0,
+      "cloud_pct": 100,
+      "wind_kmh": 11.5,
+      "condition": "rain",
+      "desc_en": "Dense Drizzle",
+      "desc_id": "Gerimis Lebat",
+      "us_aqi": 64,
+      "pm2_5": 15.8,
+      "wetness": 0.53,
       "haze": 0.29
     }
   ]
